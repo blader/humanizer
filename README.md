@@ -16,6 +16,8 @@ In a blind test, judges preferred Humanizer's rewrite over the original AI text 
 
 Humanizer edits for human readers. It does not try to get past AI detectors, and detectors still flag most of its output.
 
+We write and maintain Humanizer for English text only. Its patterns, watch lists, and examples cover English prose.
+
 ## The five strongest tells
 
 These are the most common signs of AI writing, and Humanizer rewrites any of them on sight:
