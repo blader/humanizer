@@ -491,6 +491,8 @@ A model writes for a reader who shares no context, because that fits the widest 
 
 Each pattern describes a default choice, and a person can use any one of them on purpose. Leave a watched phrase alone inside a quotation, a title, a proper name, or a passage that discusses the phrase rather than uses it. Salutations, sign-offs, and a plain "let me know" in a message predate chatbots. Text written before November 30, 2022 is not AI-written. People who judge by feel do little better than chance, and human writing keeps picking up AI habits, so look for several tells together before acting on weak ones.
 
+In Korean text, curly quotes are standard, so §21 does not apply, and dropped subjects are normal, so §11 does not apply. Korean AI text instead mixes politeness levels in one text, picks a Sino-Korean verb (제거하다, 실행하다) where a native verb (지우다, 돌리다) reads plainer, and leans on translated connectors such as ~를 통해 and ~에 있어서.
+
 Keep the details that carry the writer's voice unless they hurt the meaning:
 
 - A specific, unusual detail: a real address, an odd quote, "the lawyer who used to work upstairs from my dentist."
