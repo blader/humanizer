@@ -5,6 +5,9 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
+import sys
+import tempfile
 from pathlib import Path
 
 
@@ -150,5 +153,26 @@ if missing_patterns:
 skill_words = len(SKILL.split())
 if skill_words > 5500:
     raise SystemExit(f"Keep SKILL.md at 5,500 words or fewer; it has {skill_words}")
+
+# The sentence-rhythm helper must run and name the flat paragraph in a sample.
+RHYTHM = ROOT / "scripts" / "sentence-rhythm.py"
+if not RHYTHM.is_file():
+    raise SystemExit("Add scripts/sentence-rhythm.py, the flat-paragraph check")
+with tempfile.TemporaryDirectory() as tmp:
+    sample = Path(tmp) / "flat.md"
+    sample.write_text(
+        "One short line. Another line here. A third line follows.\n",
+        encoding="utf-8",
+    )
+    result = subprocess.run(
+        [sys.executable, str(RHYTHM), str(sample)],
+        capture_output=True,
+        text=True,
+    )
+if result.returncode != 0 or "1 flat paragraph" not in result.stdout:
+    raise SystemExit(
+        "scripts/sentence-rhythm.py must report the flat sample paragraph: "
+        f"{result.stdout.strip() or result.stderr.strip()}"
+    )
 
 print(f"Humanizer package v{skill_version} is valid")
