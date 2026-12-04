@@ -91,6 +91,8 @@ Humanize the prose in docs/launch-post.md
 
 Humanizer reads the current file in full before editing, including files it wrote earlier in the session. Its summary states how many sections it reviewed and names any it could not cover.
 
+To find flat rhythm before a rewrite, run `python3 scripts/sentence-rhythm.py path/to/file.md`. It lists the paragraphs whose sentences all run to the same length, with the spread for each one.
+
 ### Match your voice
 
 To make the rewrite sound like you, include a writing sample:
