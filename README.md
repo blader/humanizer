@@ -30,22 +30,33 @@ Humanizer checks for [26 patterns](#the-26-patterns) in all.
 
 ## Installation
 
-Once installed, run it with `/humanizer`.
-
 ### Claude Code
 
-```text
-/plugin marketplace add blader/humanizer
-/plugin install humanizer@humanizer
+From the repository root, load the plugin for the session.
+
+```bash
+claude --plugin-dir .
 ```
 
-The plugin requires Claude Code 2.1.142 or newer; on older versions, run `npx skills add blader/humanizer --global --agent claude-code`.
+For a standalone skill install, run `npx skills add . --global --agent claude-code` from the repository root.
 
 ### Codex
 
+From the repository root, install the skill with the Skills CLI.
+
 ```bash
-npx skills add blader/humanizer --global --agent codex
+npx skills add . --global --agent codex
 ```
+
+### GitHub Copilot CLI
+
+From the repository root, load the plugin for the session.
+
+```bash
+copilot --plugin-dir .
+```
+
+To install from a GitHub repository, pass its `owner/repo` to `copilot plugin install`.
 
 ### pi
 
@@ -57,7 +68,7 @@ Add `-l` to install it only in the current project. `pi update --extensions` pul
 
 ### Claude.ai and Claude Desktop
 
-Download this repository as a ZIP (**Code → Download ZIP**) and upload it as a skill in Settings.
+Zip the [skill folder](skills/humanizer/) so the ZIP contains `humanizer/SKILL.md`. Upload the ZIP in **Customize → Skills**.
 
 ### Other agents
 
@@ -65,11 +76,11 @@ Download this repository as a ZIP (**Code → Download ZIP**) and upload it as a
 npx skills add blader/humanizer --global --agent '*'
 ```
 
-This installs Humanizer for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot, and Windsurf. Omit `--global` in any command above to install it only in the current project. For an agent the Skills CLI does not cover, copy `SKILL.md` into its skill folder.
+This installs Humanizer for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot, and Windsurf. Omit `--global` in any Skills CLI command to install it only in the current project. For an agent the Skills CLI does not cover, copy the [skill folder](skills/humanizer/) into its skills directory.
 
 ## Usage
 
-Call the skill directly:
+In clients with a slash command picker, choose Humanizer and paste your text.
 
 ```
 /humanizer

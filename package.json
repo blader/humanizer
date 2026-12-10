@@ -6,6 +6,6 @@
   "repository": "github:blader/humanizer",
   "keywords": ["pi-package"],
   "pi": {
-    "skills": ["./"]
+    "skills": ["./skills"]
   }
 }

@@ -23,7 +23,7 @@ jobs:
         run: python3 scripts/validate-package.py
       - name: Check skill discovery
         run: npx --yes skills@1.5.20 add . --list
-      - name: Check Claude marketplace
+      - name: Check Claude plugin manifest
         run: |
           npm install --global @anthropic-ai/claude-code@2.1.237
-          claude plugin validate .
+          claude plugin validate .claude-plugin/plugin.json
