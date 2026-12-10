@@ -18,20 +18,28 @@ def read_package_file(path: Path) -> str:
         raise SystemExit(f"Cannot read {path.relative_to(ROOT)}: {error}")
 
 
-SKILL_PATH = ROOT / "SKILL.md"
+def read_package_json(relative_path: str) -> dict:
+    try:
+        return json.loads(read_package_file(ROOT / relative_path))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"Fix the JSON in {relative_path}: {error}")
+
+
+SKILL_LOCATION = Path("skills/humanizer/SKILL.md")
+SKILL_PATH = ROOT / SKILL_LOCATION
 SKILL = read_package_file(SKILL_PATH)
 README = read_package_file(ROOT / "README.md")
 CHANGELOG = read_package_file(ROOT / "CHANGELOG.md")
-try:
-    PLUGIN = json.loads(read_package_file(ROOT / ".claude-plugin" / "plugin.json"))
-except json.JSONDecodeError as error:
-    raise SystemExit(f"Fix the JSON in .claude-plugin/plugin.json: {error}")
-try:
-    CURSOR_PLUGIN = json.loads(
-        read_package_file(ROOT / ".cursor-plugin" / "plugin.json")
+PLUGIN_MANIFESTS = {
+    path: read_package_json(path)
+    for path in (
+        "plugin.json",
+        ".plugin/plugin.json",
+        ".claude-plugin/plugin.json",
+        ".cursor-plugin/plugin.json",
     )
-except json.JSONDecodeError as error:
-    raise SystemExit(f"Fix the JSON in .cursor-plugin/plugin.json: {error}")
+}
+PI_PACKAGE = read_package_json("package.json")
 
 
 def require_match(match: re.Match[str] | None, message: str) -> re.Match[str]:
@@ -70,8 +78,7 @@ changelog_version = require_match(
 package_versions = {
     skill_version,
     changelog_version,
-    str(PLUGIN.get("version", "")),
-    str(CURSOR_PLUGIN.get("version", "")),
+    *(str(manifest.get("version", "")) for manifest in PLUGIN_MANIFESTS.values()),
 }
 if len(package_versions) != 1:
     raise SystemExit(
@@ -79,14 +86,25 @@ if len(package_versions) != 1:
     )
 
 skill_files = {path.relative_to(ROOT) for path in ROOT.rglob("SKILL.md")}
-if SKILL_PATH.is_symlink() or skill_files != {Path("SKILL.md")}:
-    raise SystemExit("Keep one regular SKILL.md at the repo root")
-if PLUGIN.get("skills") != ["./"]:
-    raise SystemExit("Point the Claude plugin skill loader at the repo root")
-if CURSOR_PLUGIN.get("name") != "humanizer":
-    raise SystemExit("Set the Cursor plugin name to humanizer")
-if "skills" in CURSOR_PLUGIN:
-    raise SystemExit("Omit skills from the Cursor plugin so it loads the root SKILL.md")
+if SKILL_PATH.is_symlink() or skill_files != {SKILL_LOCATION}:
+    raise SystemExit(f"Keep one regular skill file at {SKILL_LOCATION}")
+for path, manifest in PLUGIN_MANIFESTS.items():
+    if manifest.get("name") != "humanizer":
+        raise SystemExit(f"Set the plugin name in {path} to humanizer")
+
+AGENT_PLUGIN_SCHEMA = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json"
+if PLUGIN_MANIFESTS["plugin.json"].get("$schema") != AGENT_PLUGIN_SCHEMA:
+    raise SystemExit(f"Set $schema in plugin.json to {AGENT_PLUGIN_SCHEMA}")
+for path in ("plugin.json", ".cursor-plugin/plugin.json"):
+    if "skills" in PLUGIN_MANIFESTS[path]:
+        raise SystemExit(f"Omit skills from {path} to use the default skills directory")
+for path in (".plugin/plugin.json", ".claude-plugin/plugin.json"):
+    if PLUGIN_MANIFESTS[path].get("skills") != "./skills/":
+        raise SystemExit(f"Point the skill loader in {path} at ./skills/")
+if PI_PACKAGE.get("pi", {}).get("skills") != ["./skills"]:
+    raise SystemExit("Point the pi package skill loader at ./skills")
+if "version" in PI_PACKAGE:
+    raise SystemExit("Omit version from package.json for Git installs")
 
 skill_description = " ".join(
     require_match(
@@ -94,11 +112,8 @@ skill_description = " ".join(
         "Write the SKILL.md description as an indented block",
     ).group(1).split()
 )
-MARKETPLACE = json.loads(read_package_file(ROOT / ".claude-plugin" / "marketplace.json"))
 package_descriptions = {
-    str(PLUGIN.get("description", "")),
-    str(CURSOR_PLUGIN.get("description", "")),
-    *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
+    str(manifest.get("description", "")) for manifest in PLUGIN_MANIFESTS.values()
 }
 if len(package_descriptions) != 1 or not skill_description.startswith(
     next(iter(package_descriptions))
