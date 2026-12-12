@@ -78,9 +78,11 @@ if len(package_versions) != 1:
         f"Use one package version in all files: {sorted(package_versions)}"
     )
 
+persian_skill = Path("skills/humanizer-fa/SKILL.md")
+expected_skills = {Path("SKILL.md"), persian_skill}
 skill_files = {path.relative_to(ROOT) for path in ROOT.rglob("SKILL.md")}
-if SKILL_PATH.is_symlink() or skill_files != {Path("SKILL.md")}:
-    raise SystemExit("Keep one regular SKILL.md at the repo root")
+if skill_files != expected_skills or any((ROOT / path).is_symlink() for path in expected_skills):
+    raise SystemExit("Keep the root and Persian skill entry points as regular files")
 if PLUGIN.get("skills") != ["./"]:
     raise SystemExit("Point the Claude plugin skill loader at the repo root")
 if CURSOR_PLUGIN.get("name") != "humanizer":
