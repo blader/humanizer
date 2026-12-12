@@ -12,7 +12,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 
 - `SKILL.md` is the source of truth for the original skill. It contains portable YAML metadata, an account of why AI text sounds the way it does, and numbered patterns grouped in six sections and ordered by strength and frequency.
 - `skills/humanizer-fa/SKILL.md` is the separately installed Persian skill. Its version and references are independent of the original package.
-- `README.md` explains installation, use, and patterns.
+- `README.md` is the Persian Humanizer project page. `README.upstream.md` documents the original skill and its patterns.
 - `CHANGELOG.md` holds the release notes, newest first. Old notes keep the pattern numbers their release used.
 - `.claude-plugin/plugin.json` describes the Claude plugin and points its skill loader at the root `SKILL.md`.
 - `.claude-plugin/marketplace.json` lets users add this repo as a Claude marketplace.
@@ -23,7 +23,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 
 ## Rules for changes
 
-Keep `SKILL.md` and `README.md` in sync.
+Keep the original `SKILL.md` and `README.upstream.md` in sync.
 
 - **Patterns:** Patterns are numbered from 1 without gaps, strongest and most frequent first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title, and every §reference. The validator derives the count from the headings and checks that README pattern names match them.
 - **Version:** Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, and `.cursor-plugin/plugin.json`. Do not add a top-level `version` field to the skill.
