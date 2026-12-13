@@ -1,18 +1,26 @@
 ---
 name: humanizer
-description: |
-  Rewrite AI-sounding text so it reads like the writer without changing what it says.
-  Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line
-  closers, staged openers, forced triads, dashes everywhere, inflated claims, sales
-  language, stock AI words, bold labels, or filler.
+description: Use when rewriting or reviewing AI-sounding prose so it reads like the writer without changing its meaning.
 license: MIT
+allowed-tools: Read
 metadata:
   version: "5.0.0"
+  author: blader
+  tags:
+    - writing
+    - prose
+    - editing
+    - style
+    - humanizer
 ---
 
 # Humanizer
 
+## Purpose
+
 Rewrite English prose so it sounds like the person who wrote it. Keep what they mean. Judge each edit by what it does for the reader. Unless the user or format sets a length, there's no word count to aim for.
+
+## Instructions
 
 ## Start with the reader
 
@@ -192,10 +200,10 @@ When dashes repeatedly join clauses, make the relationship clear with words or p
 Keep hyphens and dashes in code, commands, paths, URLs, numeric ranges and established notation such as 20–25 °C, 7–2 and pp. 12–18.
 
 **Before**
-> The policy — announced without warning — affects thousands of workers — and it takes effect today.
+> The policy — announced overnight — affects thousands of workers — and it takes effect today.
 
 **After**
-> The policy, announced without warning, takes effect today and affects thousands of workers.
+> The policy, announced overnight, takes effect today and affects thousands of workers.
 
 **Keep**
 > I was going to say yes — then I saw the deposit.
@@ -402,6 +410,29 @@ Use the surrounding conversation when available. If the audience is unclear, lea
 
 **After**
 > Yes, we can ship today. Across 41,228 requests, 99.4% finished under 400 ms, beating our 99% target.
+
+## Examples
+
+```text
+Input:  "It's not just a tool — it's a paradigm shift that empowers teams to seamlessly unlock productivity."
+Output: "It saves the team about twenty minutes on every deploy."
+```
+
+## Scripts
+
+| Script | Purpose | Usage |
+| :--- | :--- | :--- |
+| `scripts/validate-package.py` | Validate plugin package manifests and layout | `run_script("scripts/validate-package.py")` |
+
+## Limitations
+
+- Designed for English prose; non-English idioms and conventions are not covered.
+- Do not apply style rules inside direct quotations, code blocks, titles, or proper names.
+
+## Troubleshooting
+
+- **Error:** Rewritten text alters a claim, number, or citation. **Cause:** Aggressive paraphrasing. **Solution:** Re-check the draft against "What to protect" and restore exact figures and attributions verbatim.
+- **Error:** Output still sounds stiff or generic. **Cause:** No writer voice sample provided. **Solution:** Ask for a short sample of the writer's own prose or match the target genre directly.
 
 ## Sources
 
