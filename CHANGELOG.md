@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Pasted text now returns just the finished rewrite. Ask to see the edits for a comparison, or request a review for feedback without edits.
+- Protect direct quotes and the writer's voice before checking the 26 patterns. Preserve purposeful dashes. Check for repeated paragraph shapes and generic reactions to concrete results.
+- Added a Friday rewrite demo, a quick install command and voice examples to the README.
+
 ## 4.1.0
 
 - GitHub CLI can preview and install Humanizer. The direct ZIP download still contains one skill.

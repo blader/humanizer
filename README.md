@@ -1,38 +1,86 @@
 # Humanizer
 
-sponsored by [cfo.ai](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
+**Make AI writing sound like you.** An editing skill for English prose.
 
-[![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
+[![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer) · [Sponsored by cfo.ai](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
 
-Humanizer makes AI-written text sound like a person wrote it, without changing what it says. It is built on Wikipedia's [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), the guide Wikipedia editors use to catch AI-generated text, and it works in Claude Code, Codex, and any other agent that supports skills.
+![Before: I'm thrilled to announce that, after careful consideration, I've decided to take Friday off. Let that sink in. After: I’m taking Friday off.](assets/friday.svg)
 
-**Before:**
-> I'm thrilled to announce that shared drafts are finally here! 🚀 For months, our own team was drowning in files named final_v7.docx — and we knew there had to be a better way. Now two people can edit the same doc at once, with every change appearing live for both of them. It's not just a feature; it's a whole new way to collaborate. Comments stay anchored to the exact sentence they reference, even as the text around them evolves. And the best part? It's available today on every plan, completely free. Let that sink in.
+```bash
+npx skills add blader/humanizer
+```
 
-**After:**
-> Shared drafts are out today. For months our own team passed around files named final_v7.docx, and we got sick of it. Now two people can edit the same doc at once and see each other's changes as they type. Comments stay attached to the sentence they're about, even when the text around it changes. It's free on every plan.
+[Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [Claude Desktop](#claudeai-and-claude-desktop) · [More ways to install](#installation)
 
-In a blind test, judges preferred Humanizer's rewrite over the original AI text 16 times out of 16 ([#229](https://github.com/blader/humanizer/issues/229)).
+**No terminal?** [Open the prompt](SKILL.md), copy it into your chat and paste your draft underneath.
 
-Humanizer edits for human readers. It does not try to get past AI detectors, and detectors still flag most of its output.
+## Try it
 
-We write and maintain Humanizer for English text only. Its patterns, watch lists, and examples cover English prose.
+Paste this into your agent after installing Humanizer.
 
-## The five strongest tells
+```text
+Humanize this:
 
-These are the most common signs of AI writing, and Humanizer rewrites any of them on sight:
+We're thrilled to announce a pivotal milestone in our journey.
+You can finally mute the microwave.
+This isn't just a feature. It's a revolution in late-night snacking.
+```
 
-1. **Not X but Y:** "It's not just a feature, it's a shift."
-2. **One-line closers:** "Let that sink in."
-3. **Sayings that sound deep:** "At its core, what really matters is..."
-4. **A staged run-up:** "Here's the thing." "Honestly?" "The hard part is..."
-5. **Arguing with no one:** "I'm not saying X, but..."
+Humanizer looks for [26 patterns](#the-26-patterns) drawn from Wikipedia’s [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and real edits. Give it a sample of your writing to [match your voice](#match-your-voice).
 
-Humanizer checks for [26 patterns](#the-26-patterns) in all.
+## Once you see it, you can't unsee it
+
+| The habit | Before | After |
+|---|---|---|
+| The launch announcement | I'm thrilled to announce that I've decided to take Friday off. | I'm taking Friday off. |
+| The grand reveal | It’s more than a spreadsheet. It’s a way of thinking. We use it to split the rent. | We split the rent in a spreadsheet. |
+| The imaginary argument | I'm not saying meetings are bad. I'm just saying this one could have been an email. | This meeting could have been an email. |
+| The forced lesson | I burned the toast. It was a powerful reminder of the importance of being present. | I burned the toast. |
+| The narrator | Here's the thing about deadlines. They move. | Deadlines move. |
+| The mic drop | Let that sink in. | *Delete.* |
+
+If you just spotted one in your own writing, [star Humanizer](https://github.com/blader/humanizer) so you can find it next time.
+
+## Match your voice
+
+Here's one announcement edited three ways with different writing samples.
+
+> We’re excited to announce that shared drafts are now available. You can edit a document together and see each other’s changes live.
+
+| Sample | Rewrite |
+|---|---|
+| We missed our date. I should have caught it earlier. You’ll hear from me on Monday. | Shared drafts are here. You can edit a document together. You’ll see each other’s changes live. |
+| The client retries once. Both attempts use the same ID. | Shared drafts are now available. You can edit a document together. Changes show up live. |
+| omg i just tried it. you have to see this lol | omg shared drafts are here!! you can edit a doc together and see each other's changes live |
+
+Try two or three paragraphs of your own writing in the same genre as your draft.
+
+```text
+Humanize this in my voice.
+
+Writing sample:
+[paste something you wrote]
+
+Draft:
+[paste the text to edit]
+```
+
+The sample guides rhythm, punctuation and word choice. The draft supplies the story.
+
+## Usage
+
+| What you want | What to ask |
+|---|---|
+| Just the rewrite | `Humanize this:` followed by the text |
+| The rewrite and a short explanation | `Humanize this and show the edits.` |
+| Feedback only | `Review this for AI writing patterns. Don't rewrite it.` |
+| A file edit | `Humanize the prose in docs/launch-post.md.` |
+
+You can also use `/humanizer` in clients that support skill shortcuts. When editing files, Humanizer reads each one in full, preserves code, data, metadata and link targets, and reports how much it covered.
+
+Humanizer can add a specific fact even when it’s absent from your draft. Check new details before you publish. If you need a strict copyedit, ask it to use only the facts you supplied.
 
 ## Installation
-
-Once installed, run it with `/humanizer`.
 
 ### Claude Code
 
@@ -41,7 +89,7 @@ Once installed, run it with `/humanizer`.
 /plugin install humanizer@humanizer
 ```
 
-The plugin requires Claude Code 2.1.142 or newer; on older versions, run `npx skills add blader/humanizer --global --agent claude-code`.
+The plugin requires Claude Code 2.1.142 or newer. On older versions, run `npx skills add blader/humanizer --global --agent claude-code`.
 
 ### Codex
 
@@ -51,9 +99,17 @@ npx skills add blader/humanizer --global --agent codex
 
 ### Install as an agent plugin
 
+For the Codex marketplace, use these commands instead of the standalone skill install.
+
 ```bash
 codex plugin marketplace add blader/humanizer
 codex plugin add humanizer@humanizer
+```
+
+### Cursor
+
+```bash
+npx skills add blader/humanizer --global --agent cursor
 ```
 
 ### GitHub CLI
@@ -63,7 +119,7 @@ gh skill preview blader/humanizer humanizer
 gh skill install blader/humanizer humanizer
 ```
 
-This installs Humanizer in the current project. Add `--scope user` to use it across projects.
+GitHub CLI uses the latest release by default. Add `--scope user` to install across projects.
 
 ### pi
 
@@ -71,11 +127,11 @@ This installs Humanizer in the current project. Add `--scope user` to use it acr
 pi install git:github.com/blader/humanizer
 ```
 
-Add `-l` to install it only in the current project. `pi update --extensions` pulls new versions.
+Add `-l` for the current project. Run `pi update --extensions` for updates.
 
 ### Claude.ai and Claude Desktop
 
-Download this repository as a ZIP (**Code → Download ZIP**) and upload it as a skill in Settings.
+[Download the ZIP](https://github.com/blader/humanizer/archive/refs/heads/main.zip) or choose **Code → Download ZIP**. Upload it as a skill in Settings.
 
 ### Other agents
 
@@ -83,120 +139,82 @@ Download this repository as a ZIP (**Code → Download ZIP**) and upload it as a
 npx skills add blader/humanizer --global --agent '*'
 ```
 
-This installs Humanizer for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot, and Windsurf. Omit `--global` in any command above to install it only in the current project. For an agent the Skills CLI does not cover, copy `SKILL.md` into its skill folder.
-
-## Usage
-
-Call the skill directly:
-
-```
-/humanizer
-
-[paste your text here]
-```
-
-Or ask in plain language:
-
-```
-Please humanize this text: [your text]
-```
-
-To rewrite a file, pass its path:
-
-```
-Humanize the prose in docs/launch-post.md
-```
-
-Humanizer reads the current file in full before editing, including files it wrote earlier in the session. Its summary states how many sections it reviewed and names any it could not cover.
-
-### Match your voice
-
-To make the rewrite sound like you, include a writing sample:
-
-```
-/humanizer
-
-Here's a sample of my writing for voice matching:
-[paste 2-3 paragraphs of your own writing]
-
-Now humanize this text:
-[paste AI text to humanize]
-```
-
-Humanizer follows the sample's rhythm, word choice, punctuation, and deliberate quirks, including dashes if you use them.
+This installs Humanizer for every agent the Skills CLI supports, including Gemini CLI, GitHub Copilot and Windsurf. Omit `--global` to install in the current project. You can also copy [SKILL.md](SKILL.md) into your agent’s skill folder.
 
 ## How it works
 
-A language model writes whatever is most likely to come next, so by default it makes the choice that fits the widest range of readers and subjects. A person chooses for one reader and one subject. Every tell Humanizer looks for is a form of that default choice: a sentence that signals importance instead of adding a fact, rhythm or formatting applied by rule, an ordinary fact dressed as a pivotal one, text left over from the chat, or a reply that re-explains what the reader already knows.
+Humanizer starts with the reader. A reply to a teammate can skip the background you both know. A public announcement needs enough context for someone reading it for the first time.
 
-> "LLMs use statistical algorithms to guess what should come next. The result tends toward the most statistically likely result that applies to the widest variety of cases."
-> Wikipedia, ["Signs of AI writing"](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)
+It checks the whole draft for repeated ideas and rhythms, edits the passages that need work, then compares the result with the original. Sometimes the best edit is to leave a sentence alone.
 
-Humanizer marks every tell it finds, strongest first. It drafts a rewrite, merging, splitting, or reordering sentences and paragraphs as needed, then checks the draft against the patterns and the original claims before writing the final version. Where the text is generic, it adds a specific detail it knows to be true, and it keeps every claim the original made.
+> The export dropped from 14 minutes to 11. On Tuesday I used those three minutes to ring my dad back. He was still at the post office.
 
-When you paste text, Humanizer shows its work: the first rewrite, a short list of tells that survived it, and the final version. Point it at a file and it edits only the prose, leaving code, data, frontmatter, and link targets alone. Personal writing keeps the writer's opinions and quirks; technical and reference prose stays neutral and plain. Informal human text, such as chat messages, rants, and angry reviews, is left alone unless two unrelated tells appear together, and Humanizer keeps the writer's anger at full strength.
+The phone call tells you something a generic claim about productivity can't.
 
 ## The 26 patterns
 
-Humanizer numbers the patterns from strongest and most common to weakest. It edits any of the first five on one sighting, and acts on a pattern marked *weak alone* only when other tells appear in the same passage, because a careful writer may use any one of them on purpose.
+The first five are good places to start. A single word or punctuation mark tells you little about who wrote a sentence. The examples below illustrate edits, with full instructions and exceptions in [SKILL.md](SKILL.md).
 
 ### A. Staging instead of stating
 
 | # | Pattern | Before | After |
-|---|---------|--------|-------|
-| 1 | **Not X but Y** | "It's not just X, it's Y", "This doesn't mean X. It means Y." | State the point directly |
-| 2 | **One-line closers and dramatic fragments** | "That is the real win." after every section; "This shows the importance of..." after an example; "No prior. No nostalgia." | Cut the closer that repeats or explains the example; merge fragments into a specific claim |
-| 3 | **Sayings that sound deep** | "At its core, what matters is...", "Symmetry is the language of trust" | Replace the saying with the specific claim |
-| 4 | **Staged run-up before the point** | "Let's dive in", "Honestly? It depends...", "The hard part is...", "the part that doesn't" | Remove the run-up and state the point; name what "the part" stands for |
-| 5 | **Arguing with no one** | "This isn't mainly about...", "A tempting approach would be..." | Remove the unraised objection or fake option; keep any real claim |
+|---|---|---|---|
+| 1 | **Not X but Y** | It's not just a patch. It's a fix for lost drafts. | The patch fixes lost drafts. |
+| 2 | **One-line closers and dramatic fragments** | We got paid. That is the real win. | We got paid. |
+| 3 | **Sayings that sound deep** | At its core, what matters is whether the rent gets paid. | Can we pay the rent? |
+| 4 | **Staged run-up before the point** | Let's dive in. Here's what you need to know. The ferry leaves at noon. | The ferry leaves at noon. |
+| 5 | **Arguing with no one** | Don't get me wrong, I just want a refund. | I want a refund. |
 
 ### B. Rhythm by rule
 
 | # | Pattern | Before | After |
-|---|---------|--------|-------|
-| 6 | **Forced triads** | "innovation, inspiration, and insights"; three examples plus a lesson | Use the number of items the meaning needs |
-| 7 | **Repeated sentence openings** | "She noted... She noted... She filed..." | Merge the sentences or change the subject |
-| 8 | **Dashes as the universal connector** (*weak alone*) | "institutions—not the people—yet this continues—" | Use periods, commas, colons, or parentheses; keep en dashes in numeric ranges; match a sample that uses dashes |
-| 9 | **Stacked qualifiers** (*weak alone*) | "could potentially possibly be argued" | Keep only qualifiers the source supports |
-| 10 | **Hyphenated pairs everywhere** (*weak alone*) | "the report is high-quality" | Keep the hyphen before the noun or where the dictionary always uses one |
-| 11 | **Passive voice and missing subjects** (*weak alone*) | "No configuration file needed" | Name the actor when that makes the action clearer |
+|---|---|---|---|
+| 6 | **Forced triads** | It's quick, fast and speedy. | It's fast. |
+| 7 | **Repeated sentence openings** | She saw the door. She saw the lock. | She saw the door and its lock. |
+| 8 | **Dashes as the universal connector** | It rained — the tent leaked — we left. | It rained. The tent leaked, and we left. |
+| 9 | **Stacked qualifiers** | It could potentially cost more. | It could cost more. |
+| 10 | **Hyphenated pairs everywhere** | The process is well-documented. | The process is well documented. |
+| 11 | **Passive voice and missing subjects** | The vote was delayed by the board. | The board delayed the vote. |
 
 ### C. Inflation and borrowed authority
 
 | # | Pattern | Before | After |
-|---|---------|--------|-------|
-| 12 | **Overused AI words** | "delve... testament... landscape... showcasing" | Use plain words |
-| 13 | **Inflated significance** | "marking a pivotal moment", "Despite challenges... continues to thrive", "The future looks bright" | Keep the fact and drop the significance; end on the last concrete fact |
-| 14 | **Vague connection or association** | "associated with the leadership of", "in connection with" | Name the relationship if you know it |
-| 15 | **Shallow -ing phrases** | "symbolizing... reflecting... showcasing..." | Keep only what the source supports |
-| 16 | **Sales language** | "nestled within the breathtaking region" | State what the thing is |
-| 17 | **Borrowed authority** | "Experts believe...", "cited in NYT, BBC, FT, and The Hindu" | Name a real source and what it said, or remove the claim or list |
-| 18 | **Avoiding is, are, and has** | "serves as... features... boasts" | "is... has" |
+|---|---|---|---|
+| 12 | **Overused AI words** | Let's delve into the intricate pricing landscape. | What does it cost? |
+| 13 | **Inflated significance** | Opening a second store marks a pivotal moment in our journey. | We opened a second store. |
+| 14 | **Vague connection or association** | She’s associated with the choir she directs. | She directs the choir. |
+| 15 | **Shallow -ing phrases** | We added a ramp, underscoring our dedication to access. | We added a ramp. |
+| 16 | **Sales language** | Nestled in the heart of a vibrant city center | Downtown |
+| 17 | **Borrowed authority** | Experts say the lake is remarkable for its 900-foot depth. | The lake is 900 feet deep. |
+| 18 | **Avoiding is, are, and has** | The inn boasts six rooms. | The inn has six rooms. |
 
 ### D. Formatting by rule
 
 | # | Pattern | Before | After |
-|---|---------|--------|-------|
-| 19 | **Bold as decoration** | "**OKRs**, **KPIs**"; "**Performance:** Performance improved" | Remove the bold; turn a labeled list into prose |
-| 20 | **Decorative headings** | "Strategic Negotiations And Partnerships", "🚀 Launch Phase:", "The decision, on one screen" | Sentence case; remove emojis and arrows; name what the section holds |
-| 21 | **Curly quotation marks** (*weak alone*) | `said “the project”` | `said "the project"` |
+|---|---|---|---|
+| 19 | **Bold as decoration** | The **bus** stops at **every station**. | The bus stops at every station. |
+| 20 | **Decorative headings** | 🚀 Our Exciting Launch Timeline | Launch dates |
+| 21 | **Curly quotation marks** | Click “Save”, then "Close". | Click "Save", then "Close". |
 
 ### E. Leftovers from the chat and the draft
 
 | # | Pattern | Before | After |
-|---|---------|--------|-------|
-| 22 | **Chatbot residue** | "Great question! ... I hope this helps!" | Remove the wrapper and keep the content |
-| 23 | **Knowledge-limit disclaimers and guesses** | "While details are limited in available sources, it appears..." | State what the source does not show, or cut the sentence |
-| 24 | **A heading repeated in the first sentence** | "## Performance" + "Speed matters." | Let the heading do the work |
-| 25 | **Writing about the document instead of its subject** | "This function was added to replace...", "compiled from...", "The table below compares..." | Describe the subject; state a convention only when the reader cannot infer it |
+|---|---|---|---|
+| 22 | **Chatbot residue** | Great question! It's free. I hope this helps. | It's free. |
+| 23 | **Knowledge-limit disclaimers and guesses** | Little is known about her childhood, suggesting she values privacy. | The sources don't describe her childhood. |
+| 24 | **A heading repeated in the first sentence** | **Cost** · Cost matters. It’s $9 a month. | **Cost** · $9 a month. |
+| 25 | **Writing about the document instead of its subject** | The table below shows how fares vary by season. | Fares vary by season. |
 
 ### F. Writing for the wrong reader
 
 | # | Pattern | Before | After |
-|---|---------|--------|-------|
-| 26 | **Re-explaining what the reader knows** | A reply that walks the diagnosis and proves the plan works before the decision | Lead with the decision; leave the diagnosis and the proof for the ticket that follows |
+|---|---|---|---|
+| 26 | **Re-explaining what the reader knows** | As you know, you asked us to check the refund. It cleared today. | Your refund cleared today. |
 
 ## Full example
+
+<details>
+<summary>Read a travel diary before and after editing</summary>
 
 **Before (AI-sounding):**
 > I recently spent five unforgettable days in Lisbon last October, and let me tell you — this city completely stole my heart. From the moment I checked into my charming hotel perched high in the historic Alfama district, I knew I was somewhere truly special.
@@ -218,22 +236,28 @@ Humanizer numbers the patterns from strongest and most common to weakest. It edi
 >
 > The custard tarts at Pastéis de Belém are the famous ones. The best one I had came from a place in Graça, still warm from the oven.
 >
-> The part of Lisbon I liked most starts a block or two above the main squares, where the streets go quiet and nobody is in a hurry. São Jorge Castle has good views over the rooftops and a long queue to get them.
+> I liked Lisbon best a block or two above the main squares, where the streets go quiet and nobody is in a hurry. São Jorge Castle has good views over the rooftops and a long queue to get them.
 >
 > I'd go back, in spring next time, and with better shoes.
 
+</details>
+
+## Evidence and limits
+
+In a [community blind comparison](https://github.com/blader/humanizer/issues/229), AI judges preferred an earlier Humanizer rewrite to the original in 16 of 16 comparisons. All the judges came from one model family. The study also found that detectors still flagged most of the output.
+
+Humanizer edits English prose for human readers. It doesn't aim to bypass AI detectors.
+
 ## Sources
 
-- [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) is the source for the pattern list.
-- [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup) maintains the page.
-- El Attar, Dönmez, Maurer, and Falenska, ["A Systematic Analysis of Linguistic Features in AI-Generated English Text Detection Across Domains and Models"](https://arxiv.org/abs/2606.04177) (2026) is the source for the caution that most signals change with the model and the text type.
+- [Wikipedia’s Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by [WikiProject AI Cleanup](https://en.wikipedia.org/wiki/Wikipedia:WikiProject_AI_Cleanup).
+- [El Attar et al.](https://arxiv.org/abs/2606.04177) studied which signals vary by model and subject.
+- [Rallapalli et al.](https://aclanthology.org/2026.findings-emnlp.1375/) compared style across eight genres and eleven models.
 
 ## Version history
 
-See [CHANGELOG.md](CHANGELOG.md).
+[Changelog](CHANGELOG.md)
 
 ## License
 
-MIT
-
-If Humanizer helps you, a star helps other people find it.
+[MIT](LICENSE)

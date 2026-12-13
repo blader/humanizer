@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 228" width="760" height="228" role="img" aria-labelledby="title desc">
+  <title id="title">Humanizer edits a Friday announcement</title>
+  <desc id="desc">The editor crosses out the announcement and the dramatic closing to leave just the decision to take Friday off.</desc>
+  <style>
+    text { font: 28px Georgia, 'Times New Roman', serif; fill: #29251f }
+    .label { font: bold 18px ui-monospace, monospace; letter-spacing: 1px }
+    .before { fill: #983b2d }
+    .after { fill: #12624a }
+    .result { font-size: 34px }
+    .ink { fill: none; stroke: #c44834; stroke-width: 3; stroke-linecap: round }
+    .underline { stroke: #168361 }
+    @media (prefers-reduced-motion: no-preference) {
+      .ink { stroke-dasharray: 1; animation: edit 8s ease-in-out infinite both }
+      .second { animation-delay: .52s }
+      .third { animation-delay: .94s }
+      .underline { animation-delay: 1.48s }
+      @keyframes edit {
+        0%, 11% { stroke-dashoffset: 1; opacity: 1 }
+        18%, 74% { stroke-dashoffset: 0; opacity: 1 }
+        80%, 100% { stroke-dashoffset: 0; opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="760" height="228" fill="#fbf7ef" rx="12"/>
+  <path d="M113 0V228" stroke="#e4c9b8"/>
+  <path d="M0 149H760" stroke="#dbd3c3"/>
+  <text class="label before" x="24" y="44">BEFORE</text>
+  <text x="140" y="46" textLength="520" lengthAdjust="spacingAndGlyphs">I'm thrilled to announce that, after careful</text>
+  <text x="140" y="84" textLength="184" lengthAdjust="spacingAndGlyphs">consideration,</text>
+  <text x="332" y="84" textLength="373" lengthAdjust="spacingAndGlyphs">I've decided to take Friday off.</text>
+  <text x="140" y="122" textLength="194" lengthAdjust="spacingAndGlyphs">Let that sink in.</text>
+  <text class="label after" x="24" y="194">AFTER</text>
+  <text class="result" x="140" y="198" textLength="325" lengthAdjust="spacingAndGlyphs">I’m taking Friday off.</text>
+  <path class="ink" pathLength="1" d="M136 40Q320 33 487 38T664 36"/>
+  <path class="ink second" pathLength="1" d="M136 76Q211 78 323 74"/>
+  <path class="ink third" pathLength="1" d="M137 115Q228 110 337 114"/>
+  <path class="ink underline" pathLength="1" d="M298 209Q359 202 463 206"/>
+</svg>
