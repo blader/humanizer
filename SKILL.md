@@ -45,7 +45,7 @@ When the user gives a sample, first identify its style in private. Apply its rhy
 **Rewrite**
 > I know how much you hate galleries. I’m so glad you came to my first show anyway.
 
-Without a sample, follow the genre. Keep technical and reference writing plain. A pitch can be enthusiastic, a request polite, a complaint furious. Preserve the writer's humor, uncertainty, mixed feelings, asides and self-corrections. You can add a reaction where the writer would.
+Without a sample, follow the genre. Keep technical and reference writing plain. A pitch can be enthusiastic, a request polite, a complaint furious. Preserve the writer's humor, uncertainty, mixed feelings, asides and self-corrections. Let the writer’s own reactions set the tone.
 
 Keep odd details ("the lawyer who used to work upstairs from my dentist"), slang, dated references and in-jokes. Let a joke land without explaining it. A person can change their mind halfway through a sentence.
 
@@ -55,25 +55,23 @@ Leave informal writing alone unless two unrelated problems appear together or a 
 
 ### When the writing feels flat
 
-Identify what sounds off before changing a passage. A different verb, a change of order or a pause may do the job. Leave writing that already works alone.
+Identify what sounds off before changing a passage. A different verb or a change of order may do the job. Leave writing that already works alone.
 
 - **Make it personal.** In a thank-you or apology, name what the other person did or went through. Use "I" and "you" when the relationship calls for it.
 - **Make it clear.** Use familiar words for this audience. Do the arithmetic for the reader when it helps them act. Use an example when it clarifies an unfamiliar idea. Skip explanations they already know.
-- **Find the rhythm.** Put the detail that changes the story where the reader will feel it. Preserve a deliberate pause, a joke or a second thought.
+- **Keep the writer’s rhythm.** Preserve a deliberate pause or a joke already in the draft. Avoid adding a string of fragments, a staged reveal or a punchline just to sound conversational.
 
 **Before**
-> My first driving lesson was a humbling experience. I stalled the car four times prior to exiting the driveway.
+> We’re thrilled to unveil a seamless new way to manage your subscription. With just a few clicks, you can now pause your membership for up to three months.
 
 **After**
-> I stalled the car four times on my first driving lesson. We were still in the driveway.
-
-Skip embellishments that could go in any story.
+> If you’ll be away for a while, you can now pause your membership for up to three months.
 
 ### How to edit
 
 1. **Read the whole piece.** Find the point. Look for paragraphs that make the same move in the same order, even if they use different words. Notice what's missing as well as what's in the way.
 2. **Rewrite the affected passages.** You can merge, split or reorder sentences and paragraphs. If a passage needs a concrete detail, you can add a fact you know to be true even when the draft and supplied sources don't mention it. If you lack a useful detail, simplify or ask.
-3. **Read the result aloud.** Would this writer say it to this reader? Cut repetition that slows it down. Restore a turn of phrase if the edit lost the writer's voice. Watch for repeated rhythms and endings that explain what the reader just saw.
+3. **Read the result aloud.** Would this writer say it to this reader? Check the rewrite itself for the patterns below. If you turned an ordinary sentence into a dramatic sequence, put it back together. Restore a turn of phrase if the edit lost the writer’s voice.
 4. **Compare the final text with the original.** Check quotations character by character. Read the conclusion alongside the original. Restore any position you changed. Check any arithmetic against the original counts, units and time frame. Restore information lost when simplifying lists (§6), qualifiers (§9) or labels (§19). Keep the writer’s certainty and next steps clear.
 
 ### What to return
@@ -114,16 +112,21 @@ Remove the negative half when it invents a position nobody took. Keep a real cor
 
 Cut a verdict that repeats the paragraph. Common endings include "That is the real win", "Let that sink in", "This matters because..." and a closing "Overall" or "Ultimately" summary.
 
-After an example, scene or number, check whether the next sentence just names the lesson. If you cut a generic lesson, stop there. Don't write another moral to fill its place. Keep a consequence the reader couldn't infer. Keep fragments that convey timing or a change of mind.
+Look for the same event drawn out into a string of tiny sentences followed by a one-line payoff. If the fragments only count repetitions, put the count back with the action. Preserve a writer’s established rhythm when the context or sample calls for it.
+
+After an example, scene or number, check whether the next sentence just names the lesson. If you cut a generic lesson, stop there. Don't write another moral to fill its place. Keep a consequence the reader couldn't infer. Keep a deliberate interruption or a change of mind.
 
 **Before**
 > I called my sister to tell her I got the job. She screamed so loudly I had to hold the phone away from my ear. That’s the power of family support.
 
 **After**
-> When I called my sister to tell her I got the job, she screamed. I had to hold the phone away from my ear.
+> When I called to tell my sister I got the job, she screamed so loudly I had to hold the phone away from my ear.
 
-**Keep**
-> I left a message. Then another. Then I went downstairs and unplugged the phone.
+**Before**
+> The printer jammed. Then it jammed again. And again. All in ten minutes.
+
+**After**
+> The printer jammed three times in ten minutes.
 
 ### 3. Sayings that sound deep
 
@@ -180,7 +183,7 @@ When consecutive sentences repeat the subject mechanically, combine them or begi
 > She checked the address. She checked the number on the door. She knocked.
 
 **After**
-> She checked the address against the door number. Then she knocked.
+> She checked the address against the number on the door before she knocked.
 
 ### 8. Dashes as the universal connector
 

@@ -3,9 +3,9 @@
 ## Unreleased
 
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a comparison, or request a review for feedback without edits.
-- Protect direct quotes and the writer's voice before checking the 26 patterns. Preserve purposeful dashes. Check for repeated paragraph shapes and generic reactions to concrete results.
+- Protect direct quotes and the writer's voice before checking the 26 patterns. Preserve purposeful dashes. Check the rewrite itself for staged fragments, repetitive paragraphs and generic reactions.
 - Choose edits for voice, meaning and usefulness. Follow length constraints when the writer or format calls for them.
-- Added an animated piano recital story, a quick install command and three takes on a wedding announcement to the README.
+- Added an animated Undo Send example, a quick install command and three takes on a wedding announcement to the README.
 
 ## 4.1.0
 

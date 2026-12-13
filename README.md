@@ -6,7 +6,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
 
-![Before: During my first piano recital, I performed the opening four bars three times before proceeding to the fifth. After: At my first piano recital, I played four bars. Then I played them again. And again. Finally, bar five.](assets/recital.svg)
+![Before: We’re thrilled to introduce Undo Send! It’s not just a 10-second window to recall an email. It’s peace of mind. After: If you hit send and then spot the missing attachment, Undo Send gives you 10 seconds to take the email back.](assets/undo-send.svg)
 
 ```bash
 npx skills add blader/humanizer
@@ -18,14 +18,13 @@ npx skills add blader/humanizer
 
 ## Try it
 
-Try reading the two versions above out loud. In the second one you can hear the pianist start over.
+Paste this into your agent. The example above is one response from Claude Sonnet 5.5.
 
 ```text
-Humanize this for a personal essay. Let the rhythm of the
-sentences tell the story.
+Humanize this for someone who just sent an email without the attachment.
 
-During my first piano recital, I performed the opening
-four bars three times before proceeding to the fifth.
+We’re thrilled to introduce Undo Send! It’s not just a 10-second window
+to recall an email. It’s peace of mind.
 ```
 
 ## What changes
@@ -34,9 +33,9 @@ A customer waiting on a refund wants to know when the money will show up. A frie
 
 | Draft | Rewrite |
 |---|---|
-| An erroneous duplicate charge was refunded today. Processing may take three business days. | We charged you twice. I’m sorry. We refunded the extra charge today. It may take three business days to show up. |
+| An erroneous duplicate charge was refunded today. Processing may take three business days. | I’m sorry we charged you twice. We refunded the extra charge today, but it may take three business days to show up. |
 | I truly appreciate your invaluable assistance in watering the tomatoes during our absence. The first ripe one is yours. | Thanks for watering the tomatoes while we were away. The first ripe one’s yours. |
-| I achieved my annual reading goal in January due to a failure to configure the target above one book. | I hit my reading goal for the year in January. Turns out I’d left the goal at one book. |
+| Offline access is a game changer, empowering you to stay productive wherever life takes you. Your changes sync automatically on reconnection. | You can now edit documents offline, and your changes sync when you reconnect. |
 | Absolute cell references remain invariant when formulas are copied. | When you copy a formula, an absolute reference like `$A$1` keeps pointing to cell A1. |
 | Great question! We're thrilled to announce that the library now opens on Sundays. I hope this helps! | The library now opens on Sundays. |
 
@@ -57,7 +56,7 @@ Here's what happens when you give Humanizer three different writing samples.
 | Writing sample | Text to the guests |
 |---|---|
 | For the record, I voted for the blue one. The green one is growing on me. | For the record, the wedding ceremony is still at 4 pm. It's moving indoors because of the heavy rain. |
-| bring a fork. or don't. i have, conservatively, a thousand forks. | rain, so much rain. we're sorry, the wedding's moving indoors. still 4 pm. |
+| bring a fork. or don't. i have, conservatively, a thousand forks. | sorry, it's raining hard, so the wedding's moving indoors. still 4 pm. |
 | I’m so glad you’re coming all this way. I can’t wait to hug you. | We have to move the wedding ceremony indoors because of the heavy rain, and I’m so sorry. It’s still at 4 pm. I can’t wait to see you. |
 
 Try two or three paragraphs of your own writing in the same genre as your draft.
@@ -171,7 +170,7 @@ The first five are good places to start. A single word or punctuation mark tells
 | # | Pattern | Before | After |
 |---|---|---|---|
 | 1 | **Not X but Y** | It’s more than a new key. It’s a milestone. I finally have my own place. | This key opens the first place I’ve ever had to myself. |
-| 2 | **One-line closers and dramatic fragments** | I opened the envelope. I’d got in. That was the moment everything changed. | I opened the envelope. I’d got in. |
+| 2 | **One-line closers and dramatic fragments** | The printer jammed. Again. And again. Three times in ten minutes. | The printer jammed three times in ten minutes. |
 | 3 | **Sayings that sound deep** | Trust is the currency of remote work. We rely on each other across time zones. | If I promise you a draft by the time you wake up in London, you should be able to read it over breakfast. |
 | 4 | **Staged run-up before the point** | Here's what you need to know. The last ferry leaves at noon. | Catch the noon ferry. It's the last one of the day. |
 | 5 | **Arguing with no one** | Don't get me wrong, I just want a refund. | Could you refund me, please? |
@@ -181,8 +180,8 @@ The first five are good places to start. A single word or punctuation mark tells
 | # | Pattern | Before | After |
 |---|---|---|---|
 | 6 | **Forced triads** | The workshop offers connection, collaboration and peer feedback. | Bring a draft. You’ll read someone else’s work, and they’ll read yours. |
-| 7 | **Repeated sentence openings** | She checked the address. She checked the door number. She knocked. | She checked the address against the door number. Then she knocked. |
-| 8 | **Dashes as the universal connector** | It rained — the tent leaked — we left. | It rained. The tent leaked, and we left. |
+| 7 | **Repeated sentence openings** | She checked the address. She checked the door number. She knocked. | She checked the address against the number on the door before she knocked. |
+| 8 | **Dashes as the universal connector** | It rained — the tent leaked — we left. | We left when the tent started leaking in the rain. |
 | 9 | **Stacked qualifiers** | It could potentially cost more if we go over 50 seats. | Once we go over 50 seats, we might have to pay more. |
 | 10 | **Hyphenated pairs everywhere** | The process is well-documented. | The process is well documented. |
 | 11 | **Passive voice and missing subjects** | Your application was rejected by the board. A new application may be submitted in May. | The board turned down your application. You can apply again in May. |
@@ -225,21 +224,19 @@ The first five are good places to start. A single word or punctuation mark tells
 ## Full example
 
 <details>
-<summary>The full recital story, including the premature applause</summary>
+<summary>An email about a delayed order</summary>
 
 **Before**
 
-> My first piano recital was a memorable experience. I performed the opening four bars on three separate occasions before proceeding to the fifth. My teacher had encouraged me to continue playing in the event of a mistake. I did eventually complete the piece, and my brother, who had heard me practice it all summer, applauded before I finished.
+> We understand how important timely delivery is to you, and we sincerely apologize for any inconvenience this may have caused. Due to an unexpected delay at our warehouse, your order, originally scheduled to arrive on Friday, will now arrive on Monday.
+>
+> Your satisfaction is our top priority. If the updated delivery date no longer meets your needs, please don't hesitate to reach out to us by replying to this email by noon tomorrow to request a full refund.
 
 **After**
 
-> Before my first recital, my piano teacher told me that if I made a mistake, I should just keep going.
+> I’m sorry your order will be late. It got held up at our warehouse and will arrive on Monday instead of Friday.
 >
-> I played four bars. Then I played them again. And again.
->
-> Finally, bar five.
->
-> I made it to the end. My brother started clapping a little early. He’d spent the whole summer listening to me practice. He knew how close I was.
+> If Monday is too late, reply to this email by noon tomorrow and we’ll give you a full refund.
 
 </details>
 

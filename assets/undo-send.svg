@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 294" width="760" height="294" role="img" aria-labelledby="title desc">
+  <title id="title">Humanizer edits an Undo Send announcement</title>
+  <desc id="desc">The rewrite shows how to recall an email when you forget to attach a file.</desc>
+  <style>
+    text { font: 28px Georgia, 'Times New Roman', serif; fill: #29251f }
+    .label { font: bold 18px ui-monospace, monospace; letter-spacing: 1px }
+    .before { fill: #983b2d }
+    .after { fill: #12624a }
+    .ink { fill: none; stroke: #c44834; stroke-width: 3; stroke-linecap: round }
+    .highlight { fill: none; stroke: #cde9cf; stroke-width: 27 }
+    .limit { stroke: #168361 }
+    @media (prefers-reduced-motion: no-preference) {
+      .ink, .highlight { stroke-dasharray: 1; animation: mark 10s ease-in-out infinite both }
+      .contrast { animation-delay: .65s }
+      .slogan { animation-delay: 1.3s }
+      .highlight { animation-delay: 2.25s }
+      .limit { animation-delay: 3.2s }
+      @keyframes mark {
+        0%, 6% { stroke-dashoffset: 1; opacity: 1 }
+        12%, 55% { stroke-dashoffset: 0; opacity: 1 }
+        62%, 100% { stroke-dashoffset: 0; opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="760" height="294" fill="#fbf7ef" rx="12"/>
+  <path d="M113 0V294" stroke="#e4c9b8"/>
+  <path d="M0 146H760" stroke="#dbd3c3"/>
+  <text class="label before" x="24" y="43">BEFORE</text>
+  <text x="140" y="45" textLength="481" lengthAdjust="spacingAndGlyphs">We’re thrilled to introduce Undo Send!</text>
+  <text x="140" y="82" textLength="503" lengthAdjust="spacingAndGlyphs">It’s not just a 10-second window to recall</text>
+  <text x="140" y="119" textLength="347" lengthAdjust="spacingAndGlyphs">an email. It’s peace of mind.</text>
+  <path class="ink" pathLength="1" d="M140 52Q211 48 310 50"/>
+  <path class="ink contrast" pathLength="1" d="M140 90Q208 85 280 89"/>
+  <path class="ink slogan" pathLength="1" d="M260 127Q357 121 485 125"/>
+  <text class="label after" x="24" y="186">AFTER</text>
+  <path class="highlight" pathLength="1" d="M138 217L386 216"/>
+  <text x="140" y="188" textLength="400" lengthAdjust="spacingAndGlyphs">If you hit send and then spot the</text>
+  <text x="140" y="225" textLength="516" lengthAdjust="spacingAndGlyphs">missing attachment, Undo Send gives you</text>
+  <text x="140" y="262" textLength="418" lengthAdjust="spacingAndGlyphs">10 seconds to take the email back.</text>
+  <path class="ink limit" pathLength="1" d="M141 271Q201 265 273 270"/>
+</svg>

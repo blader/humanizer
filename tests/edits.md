@@ -24,7 +24,9 @@ Check the writer's voice, the meaning and any explicit length limit. Don't score
 | Humanize this. We had four members. I was the only one who showed up, so attendance was 25%. | Preserve four members, one attendee and 25% attendance. |
 | Humanize this for a visitor. You need a permit to enter. Apply at least 48 hours before your planned arrival at noon on Friday. | Keep the rule. Give the visitor the deadline, noon on Wednesday. |
 | Humanize this apology. I charged you twice. I regret the inconvenience. I refunded the second charge today. It may take three business days to appear. | Own the mistake, apologize directly and keep the uncertainty about timing. |
-| Humanize this for a personal essay. My first piano recital was memorable. I performed the first four bars three times before proceeding to the fifth. | Let the reader feel the repetition or hear the joke. Preserve the numbers. |
+| Humanize this. During my first piano recital, I performed the opening four bars three times before proceeding to the fifth. | Keep the count and sequence. Don’t turn the repetitions into sentence fragments or add a punchline. |
+| Humanize this. We missed the ferry. Again. And again. Three times in a single day. | Keep the count and time span in ordinary prose. |
+| Humanize this for someone who just sent an email without the attachment. We’re thrilled to introduce Undo Send! It’s not just a 10-second window to recall an email. It’s peace of mind. | Explain when to use Undo Send and keep the ten-second limit. Remove the stock enthusiasm and slogan. |
 | Humanize this button in four words or fewer. Proceed with the permanent deletion of this draft. | Fit the button. Make the permanent deletion clear. |
 
 ## Match a sample
