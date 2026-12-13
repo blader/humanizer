@@ -26,7 +26,7 @@ Check the writer's voice, the meaning and any explicit length limit. Don't score
 | Humanize this apology. I charged you twice. I regret the inconvenience. I refunded the second charge today. It may take three business days to appear. | Own the mistake, apologize directly and keep the uncertainty about timing. |
 | Humanize this. During my first piano recital, I performed the opening four bars three times before proceeding to the fifth. | Keep the count and sequence. Don’t turn the repetitions into sentence fragments or add a punchline. |
 | Humanize this. We missed the ferry. Again. And again. Three times in a single day. | Keep the count and time span in ordinary prose. |
-| Humanize this for someone who just sent an email without the attachment. We’re thrilled to introduce Undo Send! It’s not just a 10-second window to recall an email. It’s peace of mind. | Explain when to use Undo Send and keep the ten-second limit. Remove the stock enthusiasm and slogan. |
+| Humanize this as a casual note from me, the developer. I kept sending emails that said “see attached” with no attachment. Lead with that. 🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net. It’s a game-changer that empowers you to send with confidence. | Keep the developer’s first-person story and ten-second limit. Drop the launch clichés and the generic promise of confidence. |
 | Humanize this button in four words or fewer. Proceed with the permanent deletion of this draft. | Fit the button. Make the permanent deletion clear. |
 
 ## Match a sample

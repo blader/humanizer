@@ -6,7 +6,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
 
-![Before: We’re thrilled to introduce Undo Send! It’s not just a 10-second window to recall an email. It’s peace of mind. After: If you hit send and then spot the missing attachment, Undo Send gives you 10 seconds to take the email back.](assets/undo-send.svg)
+![Before: 🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net. It’s a game-changer that empowers you to send with confidence. After: I kept sending emails that said “see attached” with nothing attached, so I built Undo Send. It gives you 10 seconds to take an email back.](assets/undo-send.svg)
 
 ```bash
 npx skills add blader/humanizer
@@ -18,13 +18,14 @@ npx skills add blader/humanizer
 
 ## Try it
 
-Paste this into your agent. The example above is one response from Claude Sonnet 5.5.
+Give your agent a draft and a little context about who’s writing. Here’s the prompt that produced the example above with Claude Sonnet 5.5.
 
 ```text
-Humanize this for someone who just sent an email without the attachment.
+Humanize this as a casual note from me, the developer. I kept sending
+emails that said “see attached” with no attachment. Lead with that.
 
-We’re thrilled to introduce Undo Send! It’s not just a 10-second window
-to recall an email. It’s peace of mind.
+🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net.
+It’s a game-changer that empowers you to send with confidence.
 ```
 
 ## What changes
