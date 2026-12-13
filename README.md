@@ -6,7 +6,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
 
-![Before: During its first year, this newsletter’s subscriber base consisted solely of my father. After: For its first year, this newsletter had exactly one subscriber: my father. That made my open rate either 100% or a family emergency. Hi, Dad.](assets/newsletter.svg)
+![Before: During my first piano recital, I performed the opening four bars three times before proceeding to the fifth. After: At my first piano recital, I played four bars. Then I played them again. And again. Finally, bar five.](assets/recital.svg)
 
 ```bash
 npx skills add blader/humanizer
@@ -18,29 +18,31 @@ npx skills add blader/humanizer
 
 ## Try it
 
-Give your agent the same draft and see what it does with the last line.
+Try reading the two versions above out loud. In the second one you can hear the pianist start over.
 
 ```text
-Humanize the opening of my newsletter. Make it a little funny.
-End with a two-word greeting to my only subscriber.
+Humanize this for a personal essay. Let the rhythm of the
+sentences tell the story.
 
-During its first year, this newsletter’s subscriber base
-consisted solely of my father.
+During my first piano recital, I performed the opening
+four bars three times before proceeding to the fifth.
 ```
-
-Claude Sonnet 5.5 wrote the joke about the open rate. Another take on the same draft gave me “The subscriber list was my dad, and my dad was the subscriber list.”
 
 ## What changes
 
-Sometimes the sentence needs a few more words. A customer wants to know when the money will show up. Someone opening a spreadsheet for the first time could use an example.
+A customer waiting on a refund wants to know when the money will show up. A friend watering your tomatoes probably knows how you talk. Humanizer edits for the person on the other end.
 
 | Draft | Rewrite |
 |---|---|
-| An erroneous duplicate charge was refunded today. Processing may take three business days. | We charged you twice. I’m sorry about that. We refunded the extra charge today, but it may take three business days to show up in your account. |
-| Absolute cell references remain invariant when formulas are copied. | When you copy a formula, an absolute reference keeps pointing to the same cell. The dollar signs in `$A$1` tell the spreadsheet to keep both column A and row 1 fixed. |
+| An erroneous duplicate charge was refunded today. Processing may take three business days. | We charged you twice. I’m sorry. We refunded the extra charge today. It may take three business days to show up. |
+| I truly appreciate your invaluable assistance in watering the tomatoes during our absence. The first ripe one is yours. | Thanks for watering the tomatoes while we were away. The first ripe one’s yours. |
 | I achieved my annual reading goal in January due to a failure to configure the target above one book. | I hit my reading goal for the year in January. Turns out I’d left the goal at one book. |
-| I truly appreciate your invaluable assistance in watering the tomatoes during our absence. The first ripe one is yours. | Thanks for watering the tomatoes while we were away. When the first one turns red, go ahead and pick it. It's yours. |
+| Absolute cell references remain invariant when formulas are copied. | When you copy a formula, an absolute reference like `$A$1` keeps pointing to cell A1. |
 | Great question! We're thrilled to announce that the library now opens on Sundays. I hope this helps! | The library now opens on Sundays. |
+
+And sometimes the original says it best.
+
+> I’m glad we moved. I still miss the stupid radiator.
 
 Humanizer checks [26 writing patterns](#the-26-patterns) drawn from Wikipedia’s [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and real edits. [Star Humanizer](https://github.com/blader/humanizer) to keep the examples handy.
 
@@ -168,7 +170,7 @@ The first five are good places to start. A single word or punctuation mark tells
 
 | # | Pattern | Before | After |
 |---|---|---|---|
-| 1 | **Not X but Y** | It’s more than a new key. It’s a milestone. I finally have my own place. | I keep taking this key out of my pocket to look at it. For the first time, the place it opens is mine. |
+| 1 | **Not X but Y** | It’s more than a new key. It’s a milestone. I finally have my own place. | This key opens the first place I’ve ever had to myself. |
 | 2 | **One-line closers and dramatic fragments** | I opened the envelope. I’d got in. That was the moment everything changed. | I opened the envelope. I’d got in. |
 | 3 | **Sayings that sound deep** | Trust is the currency of remote work. We rely on each other across time zones. | If I promise you a draft by the time you wake up in London, you should be able to read it over breakfast. |
 | 4 | **Staged run-up before the point** | Here's what you need to know. The last ferry leaves at noon. | Catch the noon ferry. It's the last one of the day. |
@@ -179,7 +181,7 @@ The first five are good places to start. A single word or punctuation mark tells
 | # | Pattern | Before | After |
 |---|---|---|---|
 | 6 | **Forced triads** | The workshop offers connection, collaboration and peer feedback. | Bring a draft. You’ll read someone else’s work, and they’ll read yours. |
-| 7 | **Repeated sentence openings** | She checked the address. She checked the door number. She knocked. | She checked the address against the number on the door one last time. Then she knocked. |
+| 7 | **Repeated sentence openings** | She checked the address. She checked the door number. She knocked. | She checked the address against the door number. Then she knocked. |
 | 8 | **Dashes as the universal connector** | It rained — the tent leaked — we left. | It rained. The tent leaked, and we left. |
 | 9 | **Stacked qualifiers** | It could potentially cost more if we go over 50 seats. | Once we go over 50 seats, we might have to pay more. |
 | 10 | **Hyphenated pairs everywhere** | The process is well-documented. | The process is well documented. |
@@ -190,8 +192,8 @@ The first five are good places to start. A single word or punctuation mark tells
 | # | Pattern | Before | After |
 |---|---|---|---|
 | 12 | **Overused AI words** | Let's delve into the intricate pricing landscape. Plans start at $9 per seat. | Plans start at $9 per person. For a team of five, that’s $45. |
-| 13 | **Inflated significance** | Our second shop marks a pivotal moment for customers who used to cross town to reach us. | For years you’ve crossed town to shop with us. Now we’re opening our second shop. This time we’re coming to you. |
-| 14 | **Vague connection or association** | My association with the family bakery began at ten, folding boxes. | I was ten when I got my first job at the family bakery. I folded the boxes. |
+| 13 | **Inflated significance** | Our second shop marks a pivotal moment for customers who used to cross town to reach us. | You used to cross town to shop with us. Now we’re opening our second shop in your neighborhood. |
+| 14 | **Vague connection or association** | My association with the family bakery began at ten, folding boxes. | At ten, I folded boxes in the family bakery. |
 | 15 | **Shallow -ing phrases** | The last bus now leaves at 11:15, accommodating workers whose shifts end at 11. | If you finish work at 11, you’ve got 15 minutes to catch the last bus. It leaves at 11:15. |
 | 16 | **Sales language** | Our charming inn enjoys an unbeatable location opposite the ferry terminal. | When you step out of the ferry terminal, look across the street. That’s our inn. |
 | 17 | **Borrowed authority** | Experts say our bill is confusing. Seven of ten testers missed the due date. | We asked ten people to read the bill. Seven of them missed the due date. |
@@ -223,7 +225,7 @@ The first five are good places to start. A single word or punctuation mark tells
 ## Full example
 
 <details>
-<summary>How a recital went, according to the pianist</summary>
+<summary>The full recital story, including the premature applause</summary>
 
 **Before**
 
@@ -233,9 +235,11 @@ The first five are good places to start. A single word or punctuation mark tells
 
 > Before my first recital, my piano teacher told me that if I made a mistake, I should just keep going.
 >
-> I played the first four bars. Then I played them again. And then, for reasons I still can’t explain, I played them a third time.
+> I played four bars. Then I played them again. And again.
 >
-> I did get to bar five, and eventually I got to the end. My brother started clapping a little early. He’d spent the whole summer listening to me practice. He knew how close I was.
+> Finally, bar five.
+>
+> I made it to the end. My brother started clapping a little early. He’d spent the whole summer listening to me practice. He knew how close I was.
 
 </details>
 

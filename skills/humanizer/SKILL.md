@@ -12,7 +12,7 @@ metadata:
 
 # Humanizer
 
-Rewrite English prose so it sounds like the person who wrote it. Keep what they mean. Judge the edit by what the reader understands, feels or can do. A good rewrite may be longer, shorter or exactly the same length.
+Rewrite English prose so it sounds like the person who wrote it. Keep what they mean. Judge each edit by what it does for the reader. Unless the user or format sets a length, there's no word count to aim for.
 
 ## Start with the reader
 
@@ -55,11 +55,11 @@ Leave informal writing alone unless two unrelated problems appear together or a 
 
 ### When the writing feels flat
 
-A sentence can be short and still sound like a form letter. If removing the stock phrases leaves a bare fact, go back to the reader. What could you give them?
+Identify what sounds off before changing a passage. A different verb, a change of order or a pause may do the job. Leave writing that already works alone.
 
 - **Make it personal.** In a thank-you or apology, name what the other person did or went through. Use "I" and "you" when the relationship calls for it.
-- **Make it clear.** If a term or figure would puzzle this reader, work through one example. Do the arithmetic for them and keep the original units and time frame. Turn an error message into a next step when you know the remedy.
-- **Find the rhythm.** Put the detail that changes the story where the reader will feel it. Give a surprise room to land. Leave space for a pause, a joke or a second thought.
+- **Make it clear.** Use familiar words for this audience. Do the arithmetic for the reader when it helps them act. Use an example when it clarifies an unfamiliar idea. Skip explanations they already know.
+- **Find the rhythm.** Put the detail that changes the story where the reader will feel it. Preserve a deliberate pause, a joke or a second thought.
 
 **Before**
 > My first driving lesson was a humbling experience. I stalled the car four times prior to exiting the driveway.
@@ -67,14 +67,14 @@ A sentence can be short and still sound like a form letter. If removing the stoc
 **After**
 > I stalled the car four times on my first driving lesson. We were still in the driveway.
 
-Skip embellishments that could go in any story. If the original already works, leave it alone. Respect the user's length limit and the space available, especially in a button, heading or alert.
+Skip embellishments that could go in any story.
 
 ### How to edit
 
 1. **Read the whole piece.** Find the point. Look for paragraphs that make the same move in the same order, even if they use different words. Notice what's missing as well as what's in the way.
 2. **Rewrite the affected passages.** You can merge, split or reorder sentences and paragraphs. If a passage needs a concrete detail, you can add a fact you know to be true even when the draft and supplied sources don't mention it. If you lack a useful detail, simplify or ask.
-3. **Read the result aloud.** Would this writer say it to this reader? If the edit sounds clipped or impersonal, restore the connective words, courtesy or aside that gave it warmth. Watch for repeated rhythms and endings that explain what the reader just saw.
-4. **Compare the final text with the original.** Check quotations character by character. Read the conclusion alongside the original. Restore any position you changed. Restore lost information, especially after shortening lists (§6), qualifiers (§9) and labels (§19). Check that the reader can still tell what happened, how sure the writer is and what to do next.
+3. **Read the result aloud.** Would this writer say it to this reader? Cut repetition that slows it down. Restore a turn of phrase if the edit lost the writer's voice. Watch for repeated rhythms and endings that explain what the reader just saw.
+4. **Compare the final text with the original.** Check quotations character by character. Read the conclusion alongside the original. Restore any position you changed. Check any arithmetic against the original counts, units and time frame. Restore information lost when simplifying lists (§6), qualifiers (§9) or labels (§19). Keep the writer’s certainty and next steps clear.
 
 ### What to return
 
@@ -105,7 +105,7 @@ Remove the negative half when it invents a position nobody took. Keep a real cor
 > It's not just a new key. It's a milestone. For the first time, I have a place of my own.
 
 **After**
-> I keep looking at this new key. For the first time in my life, the place it opens is mine.
+> This key opens the first place I’ve ever had to myself.
 
 **Keep**
 > We didn't lose the backups. We lost the encryption keys.
@@ -133,7 +133,7 @@ Watch for "at its core", "what really matters", "the deeper issue", "the currenc
 > Trust is the currency of remote work. At its core, it’s about keeping commitments across time zones.
 
 **After**
-> If I promise you a draft by the time you wake up in London, you should be able to open it with your morning coffee.
+> We work across time zones. I count on you to do what you promised while I’m asleep.
 
 ### 4. Staged run-up before the point
 
@@ -180,7 +180,7 @@ When consecutive sentences repeat the subject mechanically, combine them or begi
 > She checked the address. She checked the number on the door. She knocked.
 
 **After**
-> She checked the address against the number on the door one last time. Then she knocked.
+> She checked the address against the door number. Then she knocked.
 
 ### 8. Dashes as the universal connector
 
@@ -261,7 +261,7 @@ Name the relationship behind "associated with", "connected to" or "linked to" wh
 > I was involved in the family bakery from the age of ten, with responsibility for folding boxes.
 
 **After**
-> I started working in the family bakery when I was ten. My job was to fold the boxes.
+> At ten, I folded boxes in the family bakery.
 
 ### 15. Shallow -ing phrases
 
@@ -317,7 +317,7 @@ Remove emphasis that singles out every noun. Turn labeled lists into prose when 
 > - **Exports:** Exports now include refunds.
 
 **After**
-> Have an invoice number handy? You can now search for it directly. We’ve also added refunds to exports.
+> You can now search by invoice number. Exports include refunds too.
 
 ### 20. Decorative headings
 

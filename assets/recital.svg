@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 294" width="760" height="294" role="img" aria-labelledby="title desc">
+  <title id="title">Humanizer edits a story about a first piano recital</title>
+  <desc id="desc">The rhythm of the rewrite lets you hear the pianist repeat the same four bars three times.</desc>
+  <style>
+    text { font: 28px Georgia, 'Times New Roman', serif; fill: #29251f }
+    .label { font: bold 18px ui-monospace, monospace; letter-spacing: 1px }
+    .before { fill: #983b2d }
+    .after { fill: #12624a }
+    .note { font: italic 32px Georgia, 'Times New Roman', serif }
+    .ink { fill: none; stroke: #c44834; stroke-width: 3; stroke-linecap: round }
+    .highlight { fill: none; stroke: #cde9cf; stroke-width: 27 }
+    .sign { stroke: #168361 }
+    @media (prefers-reduced-motion: no-preference) {
+      .ink, .highlight { stroke-dasharray: 1; animation: mark 10s ease-in-out infinite both }
+      .first { animation-delay: 1s }
+      .second { animation-delay: 1.95s }
+      .third { animation-delay: 2.9s }
+      .sign { animation-delay: 4.2s }
+      @keyframes mark {
+        0%, 6% { stroke-dashoffset: 1; opacity: 1 }
+        12%, 46% { stroke-dashoffset: 0; opacity: 1 }
+        54%, 100% { stroke-dashoffset: 0; opacity: 0 }
+      }
+    }
+  </style>
+  <rect width="760" height="294" fill="#fbf7ef" rx="12"/>
+  <path d="M113 0V294" stroke="#e4c9b8"/>
+  <path d="M0 146H760" stroke="#dbd3c3"/>
+  <text class="label before" x="24" y="43">BEFORE</text>
+  <text x="140" y="45" textLength="560" lengthAdjust="spacingAndGlyphs">During my first piano recital, I performed the</text>
+  <text x="140" y="82" textLength="450" lengthAdjust="spacingAndGlyphs">opening four bars three times before</text>
+  <text x="140" y="119" textLength="282" lengthAdjust="spacingAndGlyphs">proceeding to the fifth.</text>
+  <path class="ink" pathLength="1" d="M365 91Q429 85 504 89"/>
+  <text class="label after" x="24" y="186">AFTER</text>
+  <path class="highlight first" pathLength="1" d="M549 179L674 178"/>
+  <path class="highlight second" pathLength="1" d="M384 217L464 216"/>
+  <path class="highlight third" pathLength="1" d="M524 217L604 216"/>
+  <text x="140" y="188" textLength="532" lengthAdjust="spacingAndGlyphs">At my first piano recital, I played four bars.</text>
+  <text x="140" y="225" textLength="462" lengthAdjust="spacingAndGlyphs">Then I played them again. And again.</text>
+  <text class="note" x="140" y="267" textLength="222" lengthAdjust="spacingAndGlyphs">Finally, bar five.</text>
+  <path class="ink sign" pathLength="1" d="M248 278Q296 271 357 276"/>
+</svg>
