@@ -6,3 +6,6 @@ contact_links:
   - name: AI detectors still flag the output
     url: https://github.com/blader/humanizer#humanizer
     about: Getting past AI detectors is not a goal. Humanizer edits for human readers.
+  - name: Humanizer supports English text only
+    url: https://github.com/blader/humanizer#humanizer
+    about: Issues about other languages are outside the project's scope.
