@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0
+
+- دستور اصلی Humanizer با هر ۲۶ الگو برای فارسی ایران بازنویسی شد.
+- اسکیل و پوشهٔ ارزیابی به `persian-humanizer` تغییر نام دادند. دستور ریشه و نسخهٔ نصب با هم بررسی می‌شوند.
+- برای درخواست‌های موضوع‌محور، حفظ عبارت‌های درخواستی و فایل Markdown قابل دریافت راهنمای صریح اضافه شد.
+
+## 0.1.0
+
+- نسخهٔ اولیهٔ فارسی با مرجع لحن، واژه‌نامه و مجموعهٔ ۴۸ نمونهٔ ارزیابی.
+
+## تاریخچهٔ Humanizer اصلی
+
 ## Unreleased
 
 - Added Persian Humanizer as a separately installed skill with a contextual lexicon and a Persian evaluation set. The fork homepage documents installation, sources, and evaluation status.

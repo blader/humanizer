@@ -1,11 +1,15 @@
 {
-  "name": "humanizer",
+  "name": "persian-humanizer",
   "private": true,
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "description": "Rewrite Iranian Persian prose in the author's voice while preserving its meaning.",
   "license": "MIT",
-  "repository": "github:blader/humanizer",
-  "keywords": ["pi-package"],
+  "repository": "github:mohamadreza-rezaei/persian-humanizer",
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
-    "skills": ["./"]
+    "skills": [
+      "./"
+    ]
   }
 }

@@ -10,8 +10,8 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 
 ## Key files
 
-- `SKILL.md` is the source of truth for the original skill. It contains portable YAML metadata, an account of why AI text sounds the way it does, and numbered patterns grouped in six sections and ordered by strength and frequency.
-- `skills/humanizer-fa/SKILL.md` is the separately installed Persian skill. Its version and references are independent of the original package.
+- `SKILL.md` is the source of truth for the Persian skill. It contains portable YAML metadata, an account of why AI text sounds the way it does, and numbered patterns grouped in six sections and ordered by strength and frequency.
+- `skills/persian-humanizer/SKILL.md` mirrors the root skill byte for byte. Update both entry points together.
 - `README.md` is the Persian Humanizer project page. `README.upstream.md` documents the original skill and its patterns.
 - `CHANGELOG.md` holds the release notes, newest first. Old notes keep the pattern numbers their release used.
 - `.claude-plugin/plugin.json` describes the Claude plugin and points its skill loader at the root `SKILL.md`.
@@ -23,7 +23,7 @@ Keep the skill portable. Do not write instructions that limit it to one or two a
 
 ## Rules for changes
 
-Keep the original `SKILL.md` and `README.upstream.md` in sync.
+Keep the numbered Persian patterns in `SKILL.md` and `README.md` in sync.
 
 - **Patterns:** Patterns are numbered from 1 without gaps, strongest and most frequent first. A new tell earns a pattern only when no existing pattern already implies it; prefer folding it into an existing pattern. If you add, remove, or renumber a pattern, update the README tables, the README section title, and every §reference. The validator derives the count from the headings and checks that README pattern names match them.
 - **Version:** Keep the same version in `SKILL.md` under `metadata.version`, the first `CHANGELOG.md` heading, `.claude-plugin/plugin.json`, and `.cursor-plugin/plugin.json`. Do not add a top-level `version` field to the skill.

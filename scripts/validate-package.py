@@ -20,7 +20,7 @@ def read_package_file(path: Path) -> str:
 
 SKILL_PATH = ROOT / "SKILL.md"
 SKILL = read_package_file(SKILL_PATH)
-README = read_package_file(ROOT / "README.upstream.md")
+README = read_package_file(ROOT / "README.md")
 CHANGELOG = read_package_file(ROOT / "CHANGELOG.md")
 try:
     PLUGIN = json.loads(read_package_file(ROOT / ".claude-plugin" / "plugin.json"))
@@ -78,15 +78,15 @@ if len(package_versions) != 1:
         f"Use one package version in all files: {sorted(package_versions)}"
     )
 
-persian_skill = Path("skills/humanizer-fa/SKILL.md")
+persian_skill = Path("skills/persian-humanizer/SKILL.md")
 expected_skills = {Path("SKILL.md"), persian_skill}
 skill_files = {path.relative_to(ROOT) for path in ROOT.rglob("SKILL.md")}
 if skill_files != expected_skills or any((ROOT / path).is_symlink() for path in expected_skills):
     raise SystemExit("Keep the root and Persian skill entry points as regular files")
+if SKILL_PATH.read_bytes() != (ROOT / persian_skill).read_bytes():
+    raise SystemExit("Keep the two Persian SKILL.md files identical")
 if PLUGIN.get("skills") != ["./"]:
     raise SystemExit("Point the Claude plugin skill loader at the repo root")
-if CURSOR_PLUGIN.get("name") != "humanizer":
-    raise SystemExit("Set the Cursor plugin name to humanizer")
 if "skills" in CURSOR_PLUGIN:
     raise SystemExit("Omit skills from the Cursor plugin so it loads the root SKILL.md")
 
@@ -97,8 +97,22 @@ skill_description = " ".join(
     ).group(1).split()
 )
 MARKETPLACE = json.loads(read_package_file(ROOT / ".claude-plugin" / "marketplace.json"))
+package_name = "persian-humanizer"
+pi_package = json.loads(read_package_file(ROOT / "package.json"))
+plugins = MARKETPLACE.get("plugins", [])
+if (
+    not re.search(rf"(?m)^name: {package_name}$", yaml_metadata)
+    or len(plugins) != 1
+    or any(
+        manifest.get("name") != package_name
+        for manifest in (PLUGIN, CURSOR_PLUGIN, MARKETPLACE, pi_package, *plugins)
+    )
+):
+    raise SystemExit("Use persian-humanizer in the skill and all package manifests")
+
 package_descriptions = {
     str(PLUGIN.get("description", "")),
+    str(pi_package.get("description", "")),
     str(CURSOR_PLUGIN.get("description", "")),
     *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
 }
@@ -116,7 +130,7 @@ skill_patterns = numbered_patterns(
 )
 pattern_numbers = list(skill_patterns)
 pattern_count = len(pattern_numbers)
-if pattern_count == 0 or pattern_numbers != list(range(1, pattern_count + 1)):
+if pattern_numbers != list(range(1, 27)):
     raise SystemExit(f"Number SKILL.md patterns from 1 upward without gaps: {pattern_numbers}")
 
 readme_patterns = numbered_patterns(
@@ -133,8 +147,8 @@ renamed = [
 ]
 if renamed:
     raise SystemExit("Match the README pattern names to SKILL.md: " + "; ".join(renamed))
-if f"## The {pattern_count} patterns" not in README:
-    raise SystemExit(f"Title the README pattern section 'The {pattern_count} patterns'")
+if "## ۲۶ الگوی بازنویسی" not in README:
+    raise SystemExit("Include the Persian pattern index in README.md")
 
 # A renumber can leave a section reference pointing at the wrong pattern or at
 # nothing. CHANGELOG.md keeps the numbers each release used, so read SKILL.md only.
@@ -153,4 +167,4 @@ skill_words = len(SKILL.split())
 if skill_words > 5500:
     raise SystemExit(f"Keep SKILL.md at 5,500 words or fewer; it has {skill_words}")
 
-print(f"Humanizer package v{skill_version} is valid")
+print(f"Persian Humanizer package v{skill_version} is valid")

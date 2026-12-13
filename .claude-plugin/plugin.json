@@ -1,14 +1,22 @@
 {
-  "name": "humanizer",
-  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
-  "version": "4.0.0",
+  "name": "persian-humanizer",
+  "description": "Rewrite Iranian Persian prose in the author's voice while preserving its meaning.",
+  "version": "0.2.0",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "mohamadreza-rezaei",
+    "url": "https://github.com/mohamadreza-rezaei"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/mohamadreza-rezaei/persian-humanizer",
+  "repository": "https://github.com/mohamadreza-rezaei/persian-humanizer",
   "license": "MIT",
-  "keywords": ["writing", "editing", "humanize", "prose", "style"],
-  "skills": ["./"]
+  "keywords": [
+    "writing",
+    "editing",
+    "humanize",
+    "prose",
+    "style"
+  ],
+  "skills": [
+    "./"
+  ]
 }
