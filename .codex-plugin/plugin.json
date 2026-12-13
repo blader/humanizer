@@ -1,6 +1,6 @@
 {
   "name": "humanizer",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
   "author": {
     "name": "blader",

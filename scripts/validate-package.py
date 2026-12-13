@@ -18,20 +18,21 @@ def read_package_file(path: Path) -> str:
         raise SystemExit(f"Cannot read {path.relative_to(ROOT)}: {error}")
 
 
+def read_plugin(directory: str) -> dict:
+    path = ROOT / directory / "plugin.json"
+    try:
+        return json.loads(read_package_file(path))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"Fix the JSON in {path.relative_to(ROOT)}: {error}")
+
+
 SKILL_PATH = ROOT / "SKILL.md"
 SKILL = read_package_file(SKILL_PATH)
 README = read_package_file(ROOT / "README.md")
 CHANGELOG = read_package_file(ROOT / "CHANGELOG.md")
-try:
-    PLUGIN = json.loads(read_package_file(ROOT / ".claude-plugin" / "plugin.json"))
-except json.JSONDecodeError as error:
-    raise SystemExit(f"Fix the JSON in .claude-plugin/plugin.json: {error}")
-try:
-    CURSOR_PLUGIN = json.loads(
-        read_package_file(ROOT / ".cursor-plugin" / "plugin.json")
-    )
-except json.JSONDecodeError as error:
-    raise SystemExit(f"Fix the JSON in .cursor-plugin/plugin.json: {error}")
+PLUGIN = read_plugin(".claude-plugin")
+CURSOR_PLUGIN = read_plugin(".cursor-plugin")
+CODEX_PLUGIN = read_plugin(".codex-plugin")
 
 
 def require_match(match: re.Match[str] | None, message: str) -> re.Match[str]:
@@ -72,15 +73,27 @@ package_versions = {
     changelog_version,
     str(PLUGIN.get("version", "")),
     str(CURSOR_PLUGIN.get("version", "")),
+    str(CODEX_PLUGIN.get("version", "")),
 }
 if len(package_versions) != 1:
     raise SystemExit(
         f"Use one package version in all files: {sorted(package_versions)}"
     )
 
-skill_files = {path.relative_to(ROOT) for path in ROOT.rglob("SKILL.md")}
-if SKILL_PATH.is_symlink() or skill_files != {Path("SKILL.md")}:
-    raise SystemExit("Keep one regular SKILL.md at the repo root")
+# GitHub CLI reads blobs directly, so a symlink would install its target path as text.
+# Download ZIP omits the CLI copy through .gitattributes.
+cli_skill = ROOT / "skills" / "humanizer" / "SKILL.md"
+expected = {SKILL_PATH}
+if (ROOT / ".git").exists() or (ROOT / "skills").exists():
+    expected.add(cli_skill)
+    if (
+        not cli_skill.is_file()
+        or cli_skill.is_symlink()
+        or cli_skill.read_bytes() != SKILL_PATH.read_bytes()
+    ):
+        raise SystemExit("Refresh the GitHub CLI copy: cp SKILL.md skills/humanizer/SKILL.md")
+if SKILL_PATH.is_symlink() or set(ROOT.rglob("SKILL.md")) != expected:
+    raise SystemExit("Keep only the root SKILL.md and its GitHub CLI copy")
 if PLUGIN.get("skills") != ["./"]:
     raise SystemExit("Point the Claude plugin skill loader at the repo root")
 if CURSOR_PLUGIN.get("name") != "humanizer":
@@ -98,6 +111,7 @@ MARKETPLACE = json.loads(read_package_file(ROOT / ".claude-plugin" / "marketplac
 package_descriptions = {
     str(PLUGIN.get("description", "")),
     str(CURSOR_PLUGIN.get("description", "")),
+    str(CODEX_PLUGIN.get("description", "")),
     *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
 }
 if len(package_descriptions) != 1 or not skill_description.startswith(
