@@ -114,8 +114,10 @@ package_descriptions = {
     str(CODEX_PLUGIN.get("description", "")),
     *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
 }
-if len(package_descriptions) != 1 or not skill_description.startswith(
-    next(iter(package_descriptions))
+if (
+    len(package_descriptions) != 1
+    or not all(package_descriptions)
+    or not skill_description.startswith(next(iter(package_descriptions)))
 ):
     raise SystemExit(
         "Use the first sentence of the SKILL.md description in every plugin manifest: "
