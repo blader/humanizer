@@ -1,8 +1,9 @@
 ---
 name: humanizer
-description: Use when rewriting or reviewing AI-sounding prose so it reads like the writer without changing its meaning.
+description: |
+  Rewrite AI-sounding text so it reads like the writer without changing what it says.
+  Use when editing or reviewing prose for AI tells.
 license: MIT
-allowed-tools: Read
 metadata:
   version: "5.0.0"
   author: blader
