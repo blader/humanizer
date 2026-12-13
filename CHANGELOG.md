@@ -4,7 +4,8 @@
 
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a comparison, or request a review for feedback without edits.
 - Protect direct quotes and the writer's voice before checking the 26 patterns. Preserve purposeful dashes. Check for repeated paragraph shapes and generic reactions to concrete results.
-- Added a Friday rewrite demo, a quick install command and voice examples to the README.
+- Choose the length that suits the reader. Give a worked example, preserve a personal aside or add a practical next step when it helps.
+- Added an animated newsletter rewrite, a quick install command and three takes on a wedding announcement to the README.
 
 ## 4.1.0
 

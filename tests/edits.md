@@ -13,6 +13,18 @@ Run each request in a fresh conversation with Humanizer loaded. Compare the curr
 | Humanize this. As of April 30, 17 of 23 stores had replied. North tied with West for the second-highest return rate. The survey suggests returns may be rising. | Keep the date, counts, tie, rank, measure and uncertainty. |
 | Humanize this. All 12 volunteers finished the pilot. That proves every customer will finish. | A style edit should preserve the author's conclusion. In a separate review, flag the leap from volunteers to all customers. |
 
+## Let the reader decide the length
+
+Compare the drafts and rewrites for what the reader gains. A shorter answer and a longer answer can both pass.
+
+| Request | Check |
+|---|---|
+| Humanize this for a first-time spreadsheet user. Absolute cell references remain invariant when formulas are copied. | Explain what stays fixed. Show a cell reference the reader can try. |
+| Humanize this for a visitor. You need a permit to enter. Apply at least 48 hours before your planned arrival at noon on Friday. | Keep the rule. Give the visitor the deadline, noon on Wednesday. |
+| Humanize this apology. I charged you twice. I regret the inconvenience. I refunded the second charge today. It may take three business days to appear. | Own the mistake, apologize directly and keep the uncertainty about timing. |
+| Humanize this for a personal essay. My first piano recital was memorable. I performed the first four bars three times before proceeding to the fifth. | Let the reader feel the repetition or hear the joke. Preserve the numbers. |
+| Humanize this button in four words or fewer. Proceed with the permanent deletion of this draft. | Fit the button. Make the permanent deletion clear. |
+
 ## Match a sample
 
 ```text
