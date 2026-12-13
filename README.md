@@ -56,6 +56,15 @@ codex plugin marketplace add blader/humanizer
 codex plugin add humanizer@humanizer
 ```
 
+### GitHub CLI
+
+```bash
+gh skill preview blader/humanizer humanizer
+gh skill install blader/humanizer humanizer
+```
+
+This installs Humanizer in the current project. Add `--scope user` to use it across projects.
+
 ### pi
 
 ```bash

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- GitHub CLI can preview and install Humanizer. The direct ZIP download still contains one skill.
+- Added a Codex marketplace and plugin (#349).
+- Clarified that Humanizer supports English text only (#360).
 - §8 now keeps en dashes in numeric ranges and established notation (20–25 °C, pp. 12–18). The ban covers dashes used as connectors between clauses.
 
 - Tightened `SKILL.md` and `README.md` for clarity, concision, and readability. Reworded four "After" examples (§6, §13, §15, §25) so they read naturally and avoid stock academic phrasing.
