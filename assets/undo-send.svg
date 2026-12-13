@@ -35,10 +35,10 @@
   <path class="ink contrast" pathLength="1" d="M140 85Q208 80 280 84"/>
   <path class="ink slogan" pathLength="1" d="M207 121Q385 116 573 120"/>
   <text class="label after" x="24" y="215">AFTER</text>
-  <path class="highlight" pathLength="1" d="M522 209L701 207"/>
-  <path class="highlight missing" pathLength="1" d="M138 244L413 242"/>
-  <text x="140" y="217" textLength="559" lengthAdjust="spacingAndGlyphs">I kept sending emails that said “see attached”</text>
-  <text x="140" y="252" textLength="546" lengthAdjust="spacingAndGlyphs">with nothing attached, so I built Undo Send.</text>
-  <text x="140" y="287" textLength="557" lengthAdjust="spacingAndGlyphs">It gives you 10 seconds to take an email back.</text>
-  <path class="ink limit" pathLength="1" d="M288 296Q354 290 422 294"/>
+  <path class="highlight" pathLength="1" d="M402 209L588 207"/>
+  <path class="highlight missing" pathLength="1" d="M248 244L633 242"/>
+  <text x="140" y="217" textLength="503" lengthAdjust="spacingAndGlyphs">I got tired of sending a second email that</text>
+  <text x="140" y="252" textLength="491" lengthAdjust="spacingAndGlyphs">just said “Sorry, forgot the attachment.”</text>
+  <text x="140" y="287" textLength="545" lengthAdjust="spacingAndGlyphs">Now I have 10 seconds to undo the first one.</text>
+  <path class="ink limit" pathLength="1" d="M286 296Q352 290 420 294"/>
 </svg>
