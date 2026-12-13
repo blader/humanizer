@@ -20,12 +20,6 @@
         13%, 57% { stroke-dashoffset: 0; opacity: 1 }
         64%, 100% { stroke-dashoffset: 0; opacity: 0 }
       }
-      .note { animation: greet 10s ease-out infinite }
-      @keyframes greet {
-        0%, 27% { opacity: 0; transform: translateY(5px) }
-        34%, 91% { opacity: 1; transform: translateY(0) }
-        98%, 100% { opacity: 0 }
-      }
     }
   </style>
   <rect width="760" height="294" fill="#fbf7ef" rx="12"/>
