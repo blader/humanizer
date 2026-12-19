@@ -1,5 +1,11 @@
 # Changelog
 
+## 5.0.1
+
+- Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
+- Replaced contrived Before/After and writing-sample examples across `README.md` and `SKILL.md` with grounded drafts and plain rewrites (#391).
+- Folded the Codex plugin marketplace install commands under the `Codex` heading in `README.md` (#391).
+
 ## 5.0.0
 
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a short explanation, or request a review for feedback without edits.
