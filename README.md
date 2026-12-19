@@ -117,6 +117,17 @@ codex plugin add humanizer@humanizer
 npx skills add blader/humanizer --global --agent cursor
 ```
 
+### Kiro
+
+Kiro CLI installs powers from a local folder. Clone the repo, then install it.
+
+```bash
+git clone https://github.com/blader/humanizer.git
+kiro-cli powers install ./humanizer
+```
+
+Kiro reads the root `plugin.json` and loads the skill from `skills/humanizer/`.
+
 ### GitHub CLI
 
 ```bash

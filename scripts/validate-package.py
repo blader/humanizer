@@ -19,7 +19,7 @@ def read_package_file(path: Path) -> str:
 
 
 def read_plugin(directory: str) -> dict:
-    path = ROOT / directory / "plugin.json"
+    path = ROOT / directory / "plugin.json" if directory else ROOT / "plugin.json"
     try:
         return json.loads(read_package_file(path))
     except json.JSONDecodeError as error:
@@ -33,6 +33,7 @@ CHANGELOG = read_package_file(ROOT / "CHANGELOG.md")
 PLUGIN = read_plugin(".claude-plugin")
 CURSOR_PLUGIN = read_plugin(".cursor-plugin")
 CODEX_PLUGIN = read_plugin(".codex-plugin")
+KIRO_PLUGIN = read_plugin("")
 
 
 def require_match(match: re.Match[str] | None, message: str) -> re.Match[str]:
@@ -74,6 +75,7 @@ package_versions = {
     str(PLUGIN.get("version", "")),
     str(CURSOR_PLUGIN.get("version", "")),
     str(CODEX_PLUGIN.get("version", "")),
+    str(KIRO_PLUGIN.get("version", "")),
 }
 if len(package_versions) != 1:
     raise SystemExit(
@@ -112,6 +114,7 @@ package_descriptions = {
     str(PLUGIN.get("description", "")),
     str(CURSOR_PLUGIN.get("description", "")),
     str(CODEX_PLUGIN.get("description", "")),
+    str(KIRO_PLUGIN.get("description", "")),
     *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
 }
 if len(package_descriptions) != 1 or not skill_description.startswith(

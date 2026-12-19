@@ -11,6 +11,7 @@
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a short explanation, or request a review for feedback without edits.
 - Protect direct quotes and the writer's voice before checking the 26 patterns. Preserve purposeful dashes. Check the rewrite itself for staged fragments, repetitive paragraphs and generic reactions.
 - Choose edits for voice, meaning and usefulness. Follow length constraints when the writer or format calls for them.
+- Added a root `plugin.json` so Kiro can install Humanizer as a power.
 - Added an animated Undo Send example, a quick install command and three takes on a wedding announcement to the README.
 
 ## 4.1.0
