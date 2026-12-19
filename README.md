@@ -6,7 +6,7 @@ An agent skill that rewrites AI-sounding English prose so it reads like you wrot
 
 [![GitHub stars](https://img.shields.io/github/stars/blader/humanizer?style=flat)](https://github.com/blader/humanizer/stargazers) [![skills.sh installs](https://skills.sh/b/blader/humanizer)](https://skills.sh/blader/humanizer)
 
-![Before: 🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net. It’s a game-changer that empowers you to send with confidence. After: I kept sending emails that said “see attached” with nothing attached, so I built Undo Send. It gives you 10 seconds to take an email back.](assets/undo-send.svg)
+![Before: We're excited to announce Undo Send. It's not just a 10-second delay — it's a smarter way to catch typos or missing attachments. Send with confidence. After: We added Undo Send. You have 10 seconds after hitting send to pull an email back if you spot a typo or forget an attachment.](assets/undo-send.svg)
 
 ```bash
 npx skills add blader/humanizer
@@ -18,14 +18,13 @@ If you don't use a terminal, open [SKILL.md](SKILL.md), copy the prompt into you
 
 ## Try it
 
-Give your agent a draft and some context on who's writing. The example above came from this prompt in Claude Sonnet 5.5:
+Paste a draft into your agent after installing the skill:
 
 ```text
-Humanize this as a casual note from me, the developer. I kept sending
-emails that said “see attached” with no attachment. Lead with that.
+Humanize this:
 
-🚀 We’re thrilled to unveil Undo Send! It’s not just a 10-second safety net.
-It’s a game-changer that empowers you to send with confidence.
+We're excited to announce Undo Send. It's not just a 10-second delay — it's
+a smarter way to catch typos or missing attachments. Send with confidence.
 ```
 
 ## What changes
