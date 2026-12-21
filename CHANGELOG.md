@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.1.0
+
+- Added a Hindi and Hinglish section to `SKILL.md`. It protects quotes, the line between belief and fact, regional words, and spoken length, and lists the tells AI adds to Hindi: bookish words in speech, translated phrasing, repeated openers, ellipses, inflated words, neat morals, written-sounding dialogue, and Hindi chatbot residue.
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
