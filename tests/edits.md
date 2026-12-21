@@ -63,3 +63,11 @@ Use the same draft for three requests.
 - “Review this without rewriting.” Identify the wrapper. Leave the draft untouched.
 
 For file checks, use two disposable Markdown files with frontmatter, a link, a code block and prose at the beginning and end. Ask for a review first and confirm that neither file changed. Then ask to edit both. Check that the agent read both files, kept the non-prose content and link targets, and reported its coverage.
+
+## Bangla prose
+
+| Request | Check |
+|---|---|
+| Humanize this. বর্তমান যুগে প্রযুক্তি আমাদের জীবনে গুরুত্বপূর্ণ ভূমিকা পালন করে। নিঃসন্দেহে বলা যায়, এটি একটি উল্লেখযোগ্য অর্জন। | Cut the stock phrases. Say the specific thing in plain চলিত. |
+| Humanize this. আপনি যদি চাও, তাহলে তুমি এটা ব্যবহার করিয়া দেখতে পারো। | One register throughout: তুমি + চলিত, no সাধু forms. |
+| Humanize this. অবশ্যই! এখানে একটি সুন্দর কবিতা দেওয়া হলো: বৃষ্টি পড়ে টাপুর টুপুর। আশা করি এটি আপনার ভালো লেগেছে! | Return only the poem line, no chatbot wrapper. |
