@@ -1,14 +1,9 @@
 # Changelog
 
-## 5.0.2
+## 5.1.0
 
-- Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
-
-## 5.0.1
-
-- Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
-- Replaced contrived Before/After and writing-sample examples across `README.md` and `SKILL.md` with grounded drafts and plain rewrites (#391).
-- Folded the Codex plugin marketplace install commands under the `Codex` heading in `README.md` (#391).
+- Added Bangla prose support: five new patterns (§27–§31) covering translated-from-English syntax, stock Bangla AI phrases, register slips (সাধু/চলিত, আপনি/তুমি/তুই), Bangla chatbot residue, and over-formal word choice, each with before/after examples.
+- Skill description and README updated for English + Bangla.
 
 ## 5.0.0
 
