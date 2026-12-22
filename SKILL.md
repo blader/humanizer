@@ -4,15 +4,16 @@ description: |
   Rewrite AI-sounding text so it reads like the writer without changing what it says.
   Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line
   closers, staged openers, forced triads, dashes everywhere, inflated claims, sales
-  language, stock AI words, bold labels, or filler.
+  language, stock AI words, bold labels, or filler. Also edits Hindi and Hinglish
+  text, including scripts for short videos.
 license: MIT
 metadata:
-  version: "5.0.2"
+  version: "5.1.0"
 ---
 
 # Humanizer
 
-Rewrite English prose so it sounds like the person who wrote it without changing what they mean. Judge each edit by what it does for the reader. Don't aim for a target word count unless the user or format sets a length limit.
+Rewrite English, Hindi, or Hinglish prose so it sounds like the person who wrote it without changing what they mean. For Hindi and Hinglish, also follow [Hindi and Hinglish](#hindi-and-hinglish). Judge each edit by what it does for the reader. Don't aim for a target word count unless the user or format sets a length limit.
 
 ## Start with the reader
 
@@ -402,6 +403,34 @@ Use the surrounding conversation when available. If the audience is unclear, lea
 
 **After**
 > Yes, we can ship today. Across 41,228 requests, 99.4% finished under 400 ms, beating our 99% target.
+
+## Hindi and Hinglish
+
+Use this section for Hindi in Devanagari, Hinglish, and scripts written to be spoken, such as narration for short videos. The patterns above still apply. These are the tells AI adds to Hindi. Edit in the language and script of the draft. Never translate the text into English.
+
+### What to protect in Hindi
+
+- Copy scripture, prayers, song lines, and words quoted from a book or a saint exactly.
+- Keep the line between belief and fact. "मान्यता है", "कहते हैं", and "लोक-कथा" tell the viewer a story is folklore. A rewrite must not turn a belief into a fact.
+- Keep regional words such as Kumaoni, Garhwali, or Bhojpuri. Don't add dialect words you aren't sure of. Ask the writer instead.
+- Keep spoken length. Narration runs about 2 to 2.5 Hindi words per second, so a rewrite must not make a timed script longer.
+
+### Tells to fix
+
+- **Bookish Hindi in speech.** Words like अत्यंत, अतः, इसके अतिरिक्त, विशेष रूप से, and अद्वितीय sound written, not said. Use the words a speaker would use: बहुत, इसलिए, और, ख़ास तौर पर. Keep formal Hindi in devotional text, news, and official writing.
+- **Hindi that reads like a translation.** "ये सिर्फ़ एक कहानी नहीं, ये एक एहसास है" is pattern 1 in Hindi. So are "इसमें कोई संदेह नहीं कि", "दिलचस्प बात यह है कि", "आइए जानते हैं", and a stock "क्या आप जानते हैं…?" opener. Say the thing directly.
+- **The same opener on every line.** Repeating "कहते हैं", "मान्यता है", or "फिर" at the start of each line is pattern 7. Frame the belief once, then tell the story.
+- **Ellipses everywhere.** One or two "…" pauses can build suspense. Five in a 30-second script sound like a machine. Keep the pauses that do work.
+- **Inflated words.** अविश्वसनीय, अद्भुत, रोंगटे खड़े कर देने वाला, दिल छू लेने वाला, and हैरान कर देने वाला tell the viewer how to feel. Show the detail that makes them feel it.
+- **A neat moral at the end.** Lines like "और यही है असली ख़ुशी" or "सीख: …" are pattern 2. Cut a moral the story already made. A mystery may end on one open question.
+- **Dialogue that sounds written.** People talk in short, uneven lines. They interrupt, answer a question with a question, and use words like अरे, हाँ तो, and अच्छा. Not every character speaks in full grammatical sentences.
+- **Hindi chatbot residue.** "तो दोस्तों, आज हम बात करेंगे…", "उम्मीद है आपको पसंद आया होगा", and "प्रिय दर्शकों" are pattern 22. Keep a call to action the writer chose, such as a comment question.
+
+**Before**
+> क्या आप जानते हैं कि पहाड़ों में एक अद्भुत परंपरा है? ये सिर्फ़ एक त्योहार नहीं, ये एक एहसास है… कहते हैं बच्चे कौवों को बुलाते हैं… कहते हैं कौवे आते हैं… और यही है असली ख़ुशी।
+
+**After**
+> उत्तरायणी की सुबह पहाड़ के बच्चे छत पर चढ़कर कौवों को बुलाते हैं: "काले कौवा काले, घुघुति माला खा ले।" गले में घुघुते की माला होती है, और पहला घुघुता कौवे का।
 
 ## Sources
 

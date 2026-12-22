@@ -1,6 +1,6 @@
 # Humanizer
 
-An agent skill that rewrites AI-sounding English prose so it reads like you wrote it.
+An agent skill that rewrites AI-sounding English, Hindi, or Hinglish prose so it reads like you wrote it.
 
 [![Sponsored by cfo.ai. Meet Ari, your AI finance team. Try it free.](assets/cfo-ai.svg)](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer)
 
@@ -219,6 +219,12 @@ The patterns are ordered strongest first. One word or punctuation mark rarely pr
 |---|---|---|---|
 | 26 | **Re-explaining what the reader knows** | As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today. | We can ship today: 99.4% of 41,228 requests finished under 400 ms. |
 
+## Hindi and Hinglish
+
+This fork adds a Hindi and Hinglish section to the skill. It edits Hindi in Devanagari, Hinglish, and scripts written to be spoken, such as short-video narration. It keeps quotes from scripture and books exact, keeps folklore framed as belief, keeps regional words, and doesn't make timed scripts longer.
+
+It fixes bookish Hindi in speech, Hindi that reads like a translation, the same opener on every line, ellipses everywhere, inflated words, neat morals at the end, dialogue that sounds written, and Hindi chatbot residue.
+
 ## Full example
 
 <details>
@@ -242,7 +248,7 @@ The patterns are ordered strongest first. One word or punctuation mark rarely pr
 
 In a [community blind comparison](https://github.com/blader/humanizer/issues/229), AI judges preferred an earlier Humanizer rewrite over the original in 16 of 16 pairs, though every judge came from one model family and AI detectors still flagged most of the rewrites.
 
-Humanizer edits English prose for human readers. It isn't built to bypass AI detectors.
+Humanizer edits English, Hindi, and Hinglish prose for human readers. It isn't built to bypass AI detectors.
 
 ## Sources
 
