@@ -217,7 +217,7 @@ The patterns are ordered strongest first. One word or punctuation mark rarely pr
 
 | # | Pattern | Before | After |
 |---|---|---|---|
-| 26 | **Re-explaining what the reader knows** | As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today. | We can ship today: 99.4% of 41,228 requests finished under 400 ms. |
+| 26 | **Re-explaining what the reader knows** | As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today. | We can ship today: 99.4% of 41,228 requests finished under 400 ms, beating our 99% target. |
 
 ## Full example
 
