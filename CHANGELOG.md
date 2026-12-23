@@ -2,6 +2,7 @@
 
 ## 5.0.2
 
+- Keep the 99% target in the README pattern 26 After example so it matches the SKILL.md rule to preserve numbers.
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
 
 ## 5.0.1
