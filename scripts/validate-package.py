@@ -11,19 +11,39 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
+def display_path(path: Path) -> str:
+    try:
+        return path.relative_to(ROOT).as_posix()
+    except ValueError:
+        return path.as_posix()
+
+
 def read_package_file(path: Path) -> str:
     try:
         return path.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError) as error:
+        raise SystemExit(f"Cannot read {display_path(path)}: {error}")
+
+
+def read_package_bytes(path: Path) -> bytes:
+    try:
+        return path.read_bytes()
     except OSError as error:
-        raise SystemExit(f"Cannot read {path.relative_to(ROOT)}: {error}")
+        raise SystemExit(f"Cannot read {display_path(path)}: {error}")
+
+
+def read_json_object(path: Path) -> dict:
+    try:
+        data = json.loads(read_package_file(path))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"Fix the JSON in {display_path(path)}: {error}")
+    if not isinstance(data, dict):
+        raise SystemExit(f"{display_path(path)} must contain a JSON object")
+    return data
 
 
 def read_plugin(directory: str) -> dict:
-    path = ROOT / directory / "plugin.json"
-    try:
-        return json.loads(read_package_file(path))
-    except json.JSONDecodeError as error:
-        raise SystemExit(f"Fix the JSON in {path.relative_to(ROOT)}: {error}")
+    return read_json_object(ROOT / directory / "plugin.json")
 
 
 SKILL_PATH = ROOT / "SKILL.md"
@@ -89,7 +109,7 @@ if (ROOT / ".git").exists() or (ROOT / "skills").exists():
     if (
         not cli_skill.is_file()
         or cli_skill.is_symlink()
-        or cli_skill.read_bytes() != SKILL_PATH.read_bytes()
+        or read_package_bytes(cli_skill) != read_package_bytes(SKILL_PATH)
     ):
         raise SystemExit("Refresh the GitHub CLI copy: cp SKILL.md skills/humanizer/SKILL.md")
 if SKILL_PATH.is_symlink() or set(ROOT.rglob("SKILL.md")) != expected:
@@ -107,12 +127,19 @@ skill_description = " ".join(
         "Write the SKILL.md description as an indented block",
     ).group(1).split()
 )
-MARKETPLACE = json.loads(read_package_file(ROOT / ".claude-plugin" / "marketplace.json"))
+MARKETPLACE = read_json_object(ROOT / ".claude-plugin" / "marketplace.json")
+MARKETPLACE_PLUGINS = MARKETPLACE.get("plugins")
+if not isinstance(MARKETPLACE_PLUGINS, list) or not all(
+    isinstance(plugin, dict) for plugin in MARKETPLACE_PLUGINS
+):
+    raise SystemExit(
+        "List marketplace plugins as JSON objects in .claude-plugin/marketplace.json"
+    )
 package_descriptions = {
     str(PLUGIN.get("description", "")),
     str(CURSOR_PLUGIN.get("description", "")),
     str(CODEX_PLUGIN.get("description", "")),
-    *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
+    *(str(plugin.get("description", "")) for plugin in MARKETPLACE_PLUGINS),
 }
 if len(package_descriptions) != 1 or not skill_description.startswith(
     next(iter(package_descriptions))
