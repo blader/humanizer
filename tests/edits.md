@@ -51,6 +51,10 @@ Check for clipped, lowercase prose. Retain the book, day and lateness. Leave out
 | Humanize this. Average build time fell from eight minutes to five. That's the kind of meaningful change you feel on a busy Monday when every second counts. | Keep both times and the average. Cut the generic scene. |
 | Humanize this. The build took five minutes. That gave me just enough time to pull the toast out before the smoke alarm went off. | Preserve the personal observation. |
 | Humanize this. We added a city filter. This matters because search empowers teams. We added a month filter. This matters because every decision deserves timely insights. | Keep both filters. Drop both generic explanations. |
+| Humanize this. A client asks for something once. Now you do it every month for the same fee. | State the claim plainly: teams do extra work every month for the same fee. Leave out the scene. |
+| Humanize this. Say you told a founder last week they could hire in June. Then their biggest customer pushes a payment out to August. I'd want you to know whether that changes your answer before they send the offer. | Say what the writer wants the reader to know. Drop the hypothetical. |
+| Humanize this homepage copy. Say it the way you'd say it to a colleague. Be specific and show you know the work. Our platform empowers agencies to seamlessly track scope changes, giving teams the visibility they need to bill for extra work. | Say what the product does in plain words. Add no scene, hypothetical or invented example. |
+| Humanize this line for a venue owner. Say it the way you'd say it to a colleague, be specific, and show you know the work. Rooms earn less per booked hour with smaller groups. | Keep the plain claim. Add no scene, example or invented number. |
 
 ## Check the requested output
 

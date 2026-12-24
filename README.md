@@ -47,7 +47,7 @@ Humanizer checks [26 writing patterns](#the-26-patterns) drawn from Wikipedia's 
 
 ## Match your voice
 
-Say you need to text wedding guests that heavy rain is moving the ceremony indoors, and your draft reads like a notice from the venue:
+This draft tells wedding guests that heavy rain is moving the ceremony indoors, and it reads like a notice from the venue:
 
 > We regret to inform you that the outdoor wedding ceremony will take place indoors due to heavy rain. The original start time of 4 pm remains unchanged.
 
@@ -84,7 +84,7 @@ Humanizer uses the sample for style only and takes the facts from your draft.
 
 In clients that support skill shortcuts, you can also run `/humanizer`. On files, Humanizer reads the whole file first, leaves code, data, metadata, and link targets untouched, and reports what it covered.
 
-Humanizer can add specific facts that weren't in your draft, so check new details before you publish. For a strict copyedit, ask it to use only the facts you supplied.
+Humanizer can add specific facts that weren't in your draft, so check new details before you publish. When it has no real detail to add, it states the point plainly. For a strict copyedit, ask it to use only the facts you supplied.
 
 ## Installation
 
@@ -170,7 +170,7 @@ The patterns are ordered strongest first. One word or punctuation mark rarely pr
 | 1 | **Not X but Y** | It's not just a faster build tool. It's a workflow upgrade that saves hours every week. | The new build tool runs faster and saves hours every week. |
 | 2 | **One-line closers and dramatic fragments** | We cut cold starts in half. No hacks. No workarounds. That's the real win. | We cut cold starts in half without adding workarounds. |
 | 3 | **Sayings that sound deep** | Trust is the currency of remote work. At its core, it's about keeping commitments across time zones. | Remote teams depend on people keeping commitments across time zones. |
-| 4 | **Staged run-up before the point** | Here's what you need to know. The migration has to finish before Friday. | The migration has to finish before Friday. |
+| 4 | **Staged run-ups and scenes** | Here's the thing. A client asks for something once. Now you do it every month for the same fee. | Teams do extra work every month for the same fee. |
 | 5 | **Arguing with no one** | I'm not saying we should skip testing, but we need to ship the fix today. | We need to ship the fix today. |
 
 ### B. Rhythm by rule
