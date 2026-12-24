@@ -2,10 +2,10 @@
 
 ## Unreleased
 
-- Humanizer no longer invents a detail, scene, hypothetical, or example to sound specific or conversational. Step 2 of "How to edit" takes a concrete detail only from the draft, from the user, or from a fact the model knows to be true. With no real detail, it states the point plainly.
-- §4 is now "Staged run-ups and scenes". It also covers a scene or example that stands in for the claim: a hypothetical opener ("Say you..."), a "you" vignette, a two-sentence story, or a rhetorical either-or question. The fix is to state the claim as a plain fact. The skill still has 26 patterns.
-- Step 3 now checks the rewrite for a plain claim turned into a scene or example. "Make it clear" asks for a real example with the idea stated too.
-- Added editing checks for staged scenes to `tests/edits.md`. Reworded the README's "Match your voice" opener, which began with "Say you...".
+- Humanizer no longer invents a detail, scene, hypothetical, or example to sound specific or conversational. Step 2 of "How to edit" takes a concrete detail only from the draft, from the user, or from a fact the model knows to be true. With no real detail, it states the point plainly (#407).
+- §4 is now "Staged run-ups and scenes". It also covers a scene or example that stands in for the claim: a hypothetical opener ("Say you..."), a "you" vignette, a two-sentence story, or a rhetorical either-or question. The fix is to state the claim as a plain fact. The skill still has 26 patterns (#407).
+- Step 3 now checks the rewrite for a plain claim turned into a scene or example. "Make it clear" asks for a real example with the idea stated too (#407).
+- Added editing checks for staged scenes to `tests/edits.md`. Reworded the README's "Match your voice" opener, which began with "Say you..." (#407).
 
 ## 5.0.2
 
