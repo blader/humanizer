@@ -58,7 +58,7 @@ Leave informal writing alone unless two unrelated problems appear together or a 
 Identify what sounds off before changing a passage. A different verb or a change of order may do the job. Leave writing that already works alone.
 
 - **Make it personal.** In a thank-you or apology, name what the other person did or went through. Use "I" and "you" when the relationship calls for it.
-- **Make it clear.** Use familiar words for this audience. Do the arithmetic for the reader when it helps them act. Use a real example when it clarifies an unfamiliar idea, and state the idea too. Skip explanations they already know.
+- **Make it clear.** Use familiar words for this audience. Do the arithmetic for the reader when it helps them act. Use an example when it clarifies an unfamiliar idea. Skip explanations they already know.
 - **Keep the writer's rhythm.** Preserve a deliberate pause or a joke already in the draft. Avoid adding a string of fragments, a staged reveal, or a punchline just to sound conversational.
 
 **Before**
@@ -70,8 +70,8 @@ Identify what sounds off before changing a passage. A different verb or a change
 ### How to edit
 
 1. **Read the whole piece.** Find the point. Look for paragraphs that make the same move in the same order, even if they use different words. Notice what's missing as well as what's in the way.
-2. **Rewrite the affected passages.** You can merge, split, or reorder sentences and paragraphs. If a passage needs a concrete detail, use a real one: a fact from the draft, one the user gave you, or one you know to be true. A plausible detail, scene, hypothetical, or example is still invented. Leave it out, even when asked to be specific or conversational. With no real detail, state the point plainly or ask.
-3. **Read the result aloud.** Would this writer say it to this reader? Check the rewrite itself for the patterns below. If you turned an ordinary sentence into a dramatic sequence, put it back together. If you turned a plain claim into a scene or example, state the claim. Restore a turn of phrase if the edit lost the writer's voice.
+2. **Rewrite the affected passages.** You can merge, split, or reorder sentences and paragraphs.
+3. **Read the result aloud.** Would this writer say it to this reader? Check the rewrite itself for the patterns below. If you turned an ordinary sentence into a dramatic sequence, put it back together. Restore a turn of phrase if the edit lost the writer's voice.
 4. **Compare the final text with the original.** Check quotations character by character. Read the conclusion alongside the original. Restore any position you changed. Check any arithmetic against the original counts, units, and time frame. Restore information lost when simplifying lists (§6), qualifiers (§9), or labels (§19). Keep the writer's certainty and next steps clear.
 
 ### What to return
@@ -138,31 +138,17 @@ Watch for "at its core", "what really matters", "the deeper issue", "the currenc
 **After**
 > Remote teams depend on people keeping commitments across time zones.
 
-### 4. Staged run-ups and scenes
+### 4. Staged run-up before the point
 
 Cut a routine announcement of the next sentence, such as "I'm thrilled to announce", "Let's dive in", "Here's the thing", "Honestly?", or "the part worth sharing". Name the thing a vague "the part" points to.
 
-State the claim as a plain fact when a scene or example stands in for it: a hypothetical opener ("Say you...", "Imagine..."), a "you" vignette, a two-sentence story, or a rhetorical either-or question. Keep an example only when it is real and the claim is stated too.
-
-Preserve a real comparison ("the slowest step"), a literal part of a whole, a warning the reader needs, and an event the writer recounts. "Look" and "honestly" can be ordinary speech.
+Preserve a real comparison ("the slowest step"), a literal part of a whole, and a warning the reader needs. "Look" and "honestly" can be ordinary speech.
 
 **Before**
 > Here's what you need to know. Sharing a build folder saves space. The part nobody tells you about? One checkout can run another checkout's code.
 
 **After**
 > Sharing a build folder saves space, but one checkout can run another checkout's code.
-
-**Before**
-> A client asks for something once. Now you do it every month for the same fee.
-
-**After**
-> Teams do extra work every month for the same fee.
-
-**Before**
-> Did monthly burn just go up, or did they pay for a year of software up front? The board asks what's changed, and you're scrambling to piece together last quarter's forecast.
-
-**After**
-> A jump in monthly burn can be a year of software paid up front. Changes since the forecast the board saw last quarter are hard to trace.
 
 ### 5. Arguing with no one
 
