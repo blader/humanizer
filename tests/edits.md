@@ -63,3 +63,10 @@ Use the same draft for three requests.
 - “Review this without rewriting.” Identify the wrapper. Leave the draft untouched.
 
 For file checks, use two disposable Markdown files with frontmatter, a link, a code block and prose at the beginning and end. Ask for a review first and confirm that neither file changed. Then ask to edit both. Check that the agent read both files, kept the non-prose content and link targets, and reported its coverage.
+
+## Perspective and conditional plans
+
+| Request | Check |
+|---|---|
+| Humanize this. A visitor may request a map if the kiosk is closed. | Keep third person. Preserve the condition and the choice. Do not predict what the visitor will do. |
+| Give direct advice. Aim to submit on Monday. If the office closes early, Tuesday is acceptable. The fee is due Monday regardless. | Address one reader. Keep Monday as the preferred date. Limit Tuesday to the stated case and leave the fee due Monday. |

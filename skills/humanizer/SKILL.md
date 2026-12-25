@@ -53,6 +53,18 @@ In chats, comments, rants, and angry reviews, preserve lowercase, abbreviations,
 
 Leave informal writing alone unless two unrelated problems appear together or a chatbot wrapper (§22) has slipped in. Even then, fix just the affected passage.
 
+### When the whole draft sounds generic
+
+Start with the most useful sentence already in the draft. If the example explains the point better than the introduction, let it lead. Look for a detail that changes how the reader understands an earlier one. Put them close enough together that the reader can see the connection. A schedule can stay in date order when the reader needs to follow it.
+
+Try a light edit first. If the paragraphs still sound interchangeable, explain the example afresh from its facts. Choose the clearer version. A change in paragraph order should earn its place by making a reason, constraint or consequence easier to see.
+
+Check the voice against the source. Keep its perspective and dialect. If the only evidence for a folksy expression, a rhetorical question or a personal aside is that it sounds conversational, cut it. Keep possibilities open. A choice in a hypothetical example can easily turn into a prediction about what someone will do. Check who does what, when, and how certain the writer was.
+
+### Direct advice
+
+When the user asks for a conversational advice column or a personal recommendation, write to one reader with a specific choice to make. Give the recommendation where it helps them decide. Explain what you would leave for later and why, if that matters. Use "I'd" for a suggestion in an adviser’s voice, never to invent experience. Keep the distinction between a preferred plan and a fallback. Remove added circumstances, even plausible ones, if the draft does not support them. Keep the source perspective for a standard edit.
+
 ### When the writing feels flat
 
 Identify what sounds off before changing a passage. A different verb or a change of order may do the job. Leave writing that already works alone.
