@@ -73,6 +73,16 @@ Draft:
 
 Humanizer uses the sample for style only and takes the facts from your draft.
 
+### Give direct advice
+
+Ask for direct advice when you want to address one reader. A standard edit keeps the original point of view.
+
+**Request**
+> Give direct advice. The team plans to circulate the draft on Tuesday. If the figures are late, circulation may be deferred until Wednesday. Comments are due Friday either way.
+
+**Edit**
+> I'd send the draft on Tuesday if the figures are ready. If they're late, you can wait until Wednesday. Comments are still due Friday.
+
 ## Usage
 
 | What you want | What to ask |

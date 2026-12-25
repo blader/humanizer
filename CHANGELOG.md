@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added guidance for preserving perspective in generic drafts and keeping fallback plans conditional when a reader asks for direct advice.
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
