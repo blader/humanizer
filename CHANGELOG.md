@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Keep the draft's numbers when its arithmetic is wrong, and tell the user. 5.0.0 to 5.0.2 often changed the number, sometimes without saying so.
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
