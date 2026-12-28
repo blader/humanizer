@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- The package validator now rejects empty plugin descriptions (#383).
+- Replaced the Python package checks with a direct comparison of the two skill files. Skill discovery and Claude marketplace checks still run.
 - Restored the 99% launch target in the README example for pattern 26 (#400).
 
 ## 5.0.2
