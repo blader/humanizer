@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 318" width="760" height="318" role="img" aria-labelledby="title desc">
   <title id="title">Humanizer edits an Undo Send announcement</title>
-  <desc id="desc">The developer explains why they built Undo Send and how long you have to take an email back.</desc>
+  <desc id="desc">Humanizer cuts launch filler from an Undo Send draft and explains the 10-second window plainly.</desc>
   <style>
     text { font: 28px Georgia, 'Times New Roman', serif; fill: #29251f }
     .label { font: bold 18px ui-monospace, monospace; letter-spacing: 1px }
@@ -13,9 +13,9 @@
       .ink, .highlight { stroke-dasharray: 1; animation: mark 10s ease-in-out infinite both }
       .contrast { animation-delay: .65s }
       .slogan { animation-delay: 1.3s }
-      .highlight { animation-delay: 2.25s }
-      .missing { animation-delay: 2.9s }
-      .limit { animation-delay: 3.6s }
+      .limit { animation-delay: 2.25s }
+      .highlight { animation-delay: 2.9s }
+      .missing { animation-delay: 3.6s }
       @keyframes mark {
         0%, 6% { stroke-dashoffset: 1; opacity: 1 }
         12%, 55% { stroke-dashoffset: 0; opacity: 1 }
@@ -27,18 +27,18 @@
   <path d="M113 0V318" stroke="#e4c9b8"/>
   <path d="M0 175H760" stroke="#dbd3c3"/>
   <text class="label before" x="24" y="40">BEFORE</text>
-  <text x="140" y="42" textLength="473" lengthAdjust="spacingAndGlyphs">🚀 We’re thrilled to unveil Undo Send!</text>
-  <text x="140" y="77" textLength="426" lengthAdjust="spacingAndGlyphs">It’s not just a 10-second safety net.</text>
-  <text x="140" y="112" textLength="485" lengthAdjust="spacingAndGlyphs">It’s a game-changer that empowers you</text>
-  <text x="140" y="147" textLength="300" lengthAdjust="spacingAndGlyphs">to send with confidence.</text>
-  <path class="ink" pathLength="1" d="M175 50Q260 45 345 48"/>
-  <path class="ink contrast" pathLength="1" d="M140 85Q208 80 280 84"/>
-  <path class="ink slogan" pathLength="1" d="M207 121Q385 116 573 120"/>
+  <text x="140" y="42" textLength="478" lengthAdjust="spacingAndGlyphs">We're excited to announce Undo Send.</text>
+  <text x="140" y="77" textLength="439" lengthAdjust="spacingAndGlyphs">It's not just a 10-second delay — it's</text>
+  <text x="140" y="112" textLength="486" lengthAdjust="spacingAndGlyphs">a smarter way to catch typos or missing</text>
+  <text x="140" y="147" textLength="439" lengthAdjust="spacingAndGlyphs">attachments. Send with confidence.</text>
+  <path class="ink" pathLength="1" d="M140 50Q303 45 466 49"/>
+  <path class="ink contrast" pathLength="1" d="M140 87Q210 83 280 86"/>
+  <path class="ink slogan" pathLength="1" d="M307 155Q443 150 579 154"/>
   <text class="label after" x="24" y="215">AFTER</text>
-  <path class="highlight" pathLength="1" d="M522 209L701 207"/>
-  <path class="highlight missing" pathLength="1" d="M138 244L413 242"/>
-  <text x="140" y="217" textLength="559" lengthAdjust="spacingAndGlyphs">I kept sending emails that said “see attached”</text>
-  <text x="140" y="252" textLength="546" lengthAdjust="spacingAndGlyphs">with nothing attached, so I built Undo Send.</text>
-  <text x="140" y="287" textLength="557" lengthAdjust="spacingAndGlyphs">It gives you 10 seconds to take an email back.</text>
-  <path class="ink limit" pathLength="1" d="M288 296Q354 290 422 294"/>
+  <path class="highlight" pathLength="1" d="M388 244L620 242"/>
+  <path class="highlight missing" pathLength="1" d="M213 279L653 277"/>
+  <text x="140" y="217" textLength="536" lengthAdjust="spacingAndGlyphs">We added Undo Send. You have 10 seconds</text>
+  <text x="140" y="252" textLength="476" lengthAdjust="spacingAndGlyphs">after hitting send to pull an email back</text>
+  <text x="140" y="287" textLength="517" lengthAdjust="spacingAndGlyphs">if you spot a typo or forget an attachment.</text>
+  <path class="ink limit" pathLength="1" d="M542 226Q609 220 676 225"/>
 </svg>

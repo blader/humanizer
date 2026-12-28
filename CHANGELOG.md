@@ -1,8 +1,22 @@
 # Changelog
 
+## Unreleased
+
+- The package validator now rejects empty plugin descriptions (#383).
+- Restored the 99% launch target in the README example for pattern 26 (#400).
+
+## 5.0.2
+
+- Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
+
+## 5.0.1
+
+- Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
+- Replaced contrived Before/After and writing-sample examples across `README.md` and `SKILL.md` with grounded drafts and plain rewrites (#391).
+- Folded the Codex plugin marketplace install commands under the `Codex` heading in `README.md` (#391).
+
 ## 5.0.0
 
-- `scripts/validate-package.py` now fails when a plugin manifest has an empty description.
 - Pasted text now returns just the finished rewrite. Ask to see the edits for a short explanation, or request a review for feedback without edits.
 - Protect direct quotes and the writer's voice before checking the 26 patterns. Preserve purposeful dashes. Check the rewrite itself for staged fragments, repetitive paragraphs and generic reactions.
 - Choose edits for voice, meaning and usefulness. Follow length constraints when the writer or format calls for them.
