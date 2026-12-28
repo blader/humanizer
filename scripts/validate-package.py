@@ -33,6 +33,10 @@ CHANGELOG = read_package_file(ROOT / "CHANGELOG.md")
 PLUGIN = read_plugin(".claude-plugin")
 CURSOR_PLUGIN = read_plugin(".cursor-plugin")
 CODEX_PLUGIN = read_plugin(".codex-plugin")
+OPENCODE_PLUGIN = read_plugin(".opencode-plugin")
+OPENCODE_PACKAGE = json.loads(
+    read_package_file(ROOT / ".opencode-plugin" / "package.json")
+)
 
 
 def require_match(match: re.Match[str] | None, message: str) -> re.Match[str]:
@@ -74,6 +78,8 @@ package_versions = {
     str(PLUGIN.get("version", "")),
     str(CURSOR_PLUGIN.get("version", "")),
     str(CODEX_PLUGIN.get("version", "")),
+    str(OPENCODE_PLUGIN.get("version", "")),
+    str(OPENCODE_PACKAGE.get("version", "")),
 }
 if len(package_versions) != 1:
     raise SystemExit(
@@ -100,6 +106,9 @@ if CURSOR_PLUGIN.get("name") != "humanizer":
     raise SystemExit("Set the Cursor plugin name to humanizer")
 if "skills" in CURSOR_PLUGIN:
     raise SystemExit("Omit skills from the Cursor plugin so it loads the root SKILL.md")
+opencode_entry = (ROOT / ".opencode-plugin" / str(OPENCODE_PLUGIN.get("entry", ""))).resolve()
+if OPENCODE_PLUGIN.get("name") != "humanizer" or not opencode_entry.is_file():
+    raise SystemExit("Point the OpenCode plugin at humanizer with an existing entry file")
 
 skill_description = " ".join(
     require_match(
@@ -112,6 +121,7 @@ package_descriptions = {
     str(PLUGIN.get("description", "")),
     str(CURSOR_PLUGIN.get("description", "")),
     str(CODEX_PLUGIN.get("description", "")),
+    str(OPENCODE_PLUGIN.get("description", "")),
     *(str(plugin.get("description", "")) for plugin in MARKETPLACE.get("plugins", [])),
 }
 if len(package_descriptions) != 1 or not skill_description.startswith(

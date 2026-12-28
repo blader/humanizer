@@ -3,6 +3,7 @@
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
+- Added an OpenCode V2 plugin in `.opencode-plugin/`. It registers the Humanizer skill and adds the `/humanize` command. The README explains plugin and skill-only setup, and the validator checks the new manifest.
 
 ## 5.0.1
 

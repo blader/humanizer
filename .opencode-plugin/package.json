@@ -1,0 +1,14 @@
+{
+  "name": "opencode-humanizer-plugin",
+  "version": "5.0.2",
+  "private": true,
+  "description": "OpenCode V2 plugin that loads the Humanizer skill and adds the /humanize command.",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": ["index.ts", "plugin.json"],
+  "dependencies": {
+    "@opencode/plugin": "^2.6.7"
+  }
+}

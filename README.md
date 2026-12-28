@@ -12,7 +12,7 @@ An agent skill that rewrites AI-sounding English prose so it reads like you wrot
 npx skills add blader/humanizer
 ```
 
-[Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [Claude Desktop](#claudeai-and-claude-desktop) · [More ways to install](#installation)
+[Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [OpenCode](#opencode) · [Claude Desktop](#claudeai-and-claude-desktop) · [More ways to install](#installation)
 
 If you don't use a terminal, open [SKILL.md](SKILL.md), copy the prompt into your chat, and paste your draft underneath.
 
@@ -114,6 +114,34 @@ codex plugin add humanizer@humanizer
 
 ```bash
 npx skills add blader/humanizer --global --agent cursor
+```
+
+### OpenCode
+
+The repository includes an OpenCode V2 plugin in `.opencode-plugin/`. It registers the Humanizer skill as `humanizer` and adds the `/humanize` command. The repository's `opencode.json` loads the plugin when you start OpenCode in this checkout.
+
+To use the plugin from another project, add the plugin directory to your OpenCode config with an absolute path:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": ["/path/to/humanizer/.opencode-plugin"]
+}
+```
+
+Then mention `@humanizer` in a request or pass a draft to `/humanize`:
+
+```text
+/humanize Great question! The shop opens Friday. I hope this helps!
+```
+
+OpenCode can also read the skill without the plugin. Add the `skills` directory to your config:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": ["/path/to/humanizer/skills"]
+}
 ```
 
 ### GitHub CLI
