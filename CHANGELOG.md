@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Restored the 99% launch target in the README example for pattern 26 (#400).
+
 ## 5.0.2
 
 - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
