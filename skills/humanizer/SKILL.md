@@ -170,7 +170,7 @@ Look for an objection or discarded alternative nobody raised. "I'm not saying", 
 Test each item for a distinct idea. Keep three real items, including their order and relative importance. Cut the filler that makes a list sound complete. Watch for the same habit across paragraphs, each with an example, an imagined benefit, and a lesson.
 
 **Before**
-> The workshop offers connection, collaboration, and community. Each person brings a draft and reads a partner's work.
+> The workshop offers connection, collaboration, and community. Each person brings a draft to exchange with a partner for feedback.
 
 **After**
 > Bring a draft to the workshop. You'll swap with a partner and give each other feedback.
