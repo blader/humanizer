@@ -313,24 +313,31 @@ Use a simple verb when it carries the same meaning as "serves as", "stands as", 
 
 ### 19. Bold as decoration
 
-Remove emphasis that singles out every noun. Turn labeled lists into prose when the labels merely repeat the items. Keep definitions a newcomer needs, steps, warnings, and labels that help the reader compare options.
+Remove emphasis that singles out every noun. Cut inline bold or colon-labeled mini-headings on bullet items when the labels only repeat the sentence or dress up a short point as a category. Turn those labeled lists into prose or plain sentences. Keep definitions a newcomer needs, steps, warnings, and labels that help the reader compare options.
 
 **Before**
 > - **Search:** Search now checks invoice numbers.
-> - **Exports:** Exports now include refunds.
+> - **Flexible export and refund visibility:** Exports now include refunds, and you can choose CSV or JSON.
 
 **After**
-> You can now search by invoice number. Exports include refunds too.
+> You can now search by invoice number. Exports include refunds too, in CSV or JSON.
 
 ### 20. Decorative headings
 
-Use headings that help the reader find something. Prefer sentence case unless the publication uses a different style. Remove a repeated title, ornamental dividers, and emojis that decorate every section. Keep symbols that convey status or fit the writer's voice.
+Use headings that help the reader find something. Prefer sentence case unless the publication uses a different style. Remove a repeated title, ornamental dividers, emojis that decorate every section, and headings stacked over one- or two-sentence sections that read better without them. Replace inflated abstract noun phrases ("A and B" category titles) with plain wording that says what the section covers. Keep symbols that convey status or fit the writer's voice.
 
 **Before**
 > ## 🚀 All Six Options, On One Screen
 
 **After**
 > ## How the six options compare
+
+**Before**
+> ### Multi-file encryption and flexible mode selection
+> You can encrypt several files at once in CBC or CTR mode.
+
+**After**
+> You can encrypt several files at once in CBC or CTR mode.
 
 ### 21. Curly quotation marks
 
