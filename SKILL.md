@@ -313,7 +313,13 @@ Use a simple verb when it carries the same meaning as "serves as", "stands as", 
 
 ### 19. Bold as decoration
 
-Remove emphasis that singles out every noun. Cut inline bold or colon-labeled mini-headings on bullet items when the labels only repeat the sentence or dress up a short point as a category. Turn those labeled lists into prose or plain sentences. Keep definitions a newcomer needs, steps, warnings, and labels that help the reader compare options.
+Remove bold sprinkled mid-sentence onto ordinary nouns, keywords, or numbers for emphasis. If a point matters, put it at the start of the sentence instead of bolding words inside prose. Cut inline bold or colon-labeled mini-headings on bullet items when the labels only repeat the sentence or dress up a short point as a category, and turn them into prose or plain sentences. Keep definitions a newcomer needs, steps, warnings, and labels that help the reader compare options.
+
+**Before**
+> The new build cuts **export time** to **4 seconds** and adds **refunds** to **CSV reports**.
+
+**After**
+> The new build cuts export time to 4 seconds and adds refunds to CSV reports.
 
 **Before**
 > - **Search:** Search now checks invoice numbers.
