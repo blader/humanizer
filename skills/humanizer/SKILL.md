@@ -395,13 +395,24 @@ Keep provenance, methods needed to reproduce results, and conventions readers ca
 
 In a reply, lead with the decision or answer. Cut background the reader supplied and reasoning they already accepted. Keep any evidence they asked for, the fact that could change their mind, and what they need to do next.
 
-Use the surrounding conversation when available. If the audience is unclear, leave essential context in place. A standalone article needs more explanation than the last message in a thread.
+Use the surrounding conversation when available. Keep shorthand the intended reader understands. If the audience is unclear, leave essential context in place.
+
+Read standalone writing on its own, especially a summary. Watch for the curse of knowledge. The writer may assume readers know something only the writer saw in a planning thread or notes. Name the subject or explain the reference using only the draft or supplied sources. If a detail the reader needs is missing, ask for it before rewriting or flag the gap in a review.
 
 **Before**
 > As you know, we agreed that we need 99% of requests under 400 ms. The results are in. Across 41,228 requests, 99.4% finished under 400 ms. So yes, we can ship today.
 
 **After**
 > Yes, we can ship today. Across 41,228 requests, 99.4% finished under 400 ms, beating our 99% target.
+
+**Context for a standalone summary**
+> The planning thread is about changing the start time of the Saturday repair workshop.
+
+**Before**
+> The new time is 11 am starting June 6.
+
+**After**
+> Starting June 6, the Saturday repair workshop moves to 11 am.
 
 ## Sources
 

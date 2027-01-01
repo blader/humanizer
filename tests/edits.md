@@ -22,6 +22,9 @@ Check the writer's voice, the meaning and any explicit length limit. Don't score
 |---|---|
 | Humanize this. I’m glad we moved. I still miss the stupid radiator. | Keep the mixed feelings and the word “stupid”. The original can stand unchanged. |
 | Humanize this for a first-time spreadsheet user. Absolute cell references remain invariant when formulas are copied. | Make it clear what stays fixed when copying a formula. A cell reference can help. |
+| Humanize this as a standalone summary for first-time readers. The planning thread is about changing the start time of the Saturday repair workshop. Draft: The new time is 11 am starting June 6. | Name the Saturday repair workshop and say its start time changed. Keep 11 am and June 6. "New" can stay. |
+| Humanize this as a reply in the planning thread about the Saturday repair workshop's start time. Draft: The new time is 11 am starting June 6. | Keep 11 am and June 6. The workshop can stay unnamed because the readers already know which event the reply is about. |
+| Humanize this as a standalone summary for first-time readers. Draft: The new time is 11 am starting June 6. | Ask what the time applies to. Preserve 11 am and June 6 in any rewrite. Leave the event and the previous time unspecified. |
 | Humanize this. We had four members. I was the only one who showed up, so attendance was 25%. | Preserve four members, one attendee and 25% attendance. |
 | Humanize this for a visitor. You need a permit to enter. Apply at least 48 hours before your planned arrival at noon on Friday. | Keep the rule. Give the visitor the deadline, noon on Wednesday. |
 | Humanize this apology. I charged you twice. I regret the inconvenience. I refunded the second charge today. It may take three business days to appear. | Own the mistake, apologize directly and keep the uncertainty about timing. |
