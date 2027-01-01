@@ -140,9 +140,9 @@ Watch for "at its core", "what really matters", "the deeper issue", "the currenc
 
 ### 4. Staged run-up before the point
 
-Cut a routine announcement of the next sentence, such as "I'm thrilled to announce", "Let's dive in", "Here's the thing", "Honestly?", or "the part worth sharing". Name the thing a vague "the part" points to.
+Cut a routine announcement of the next sentence, such as "I'm thrilled to announce", "Let's dive in", "Here's the thing", "Honestly?", or "the part worth sharing". Name the thing a vague "the part" points to. State the point directly instead of using a noun phrase and a colon to set up a reveal, such as "The detail that makes it work: ..." or "The best part: it learns."
 
-Preserve a real comparison ("the slowest step"), a literal part of a whole, and a warning the reader needs. "Look" and "honestly" can be ordinary speech.
+Preserve a real comparison ("the slowest step"), a literal part of a whole, an ordinary label ("Deadline: Friday."), and a warning the reader needs. "Look" and "honestly" can be ordinary speech.
 
 **Before**
 > Here's what you need to know. Sharing a build folder saves space. The part nobody tells you about? One checkout can run another checkout's code.
