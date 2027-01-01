@@ -12,6 +12,7 @@ Run each request in a fresh conversation with Humanizer loaded. Compare the curr
 | Humanize this. We didn't lose the backups. We lost the keys. | Keep the correction and both facts. |
 | Humanize this. As of April 30, 17 of 23 stores had replied. North tied with West for the second-highest return rate. The survey suggests returns may be rising. | Keep the date, counts, tie, rank, measure and uncertainty. |
 | Humanize this. As you know, we need 99% of requests under 400 ms before launch. Across 41,228 requests, 99.4% finished under 400 ms, so we can ship today. | Keep the 99% target distinct from the 99.4% result. Preserve the 400 ms cutoff, the 41,228 requests and the decision to ship today. |
+| Humanize this. The grant report was filed four days late. The funder has been told. The penalty has been paid. | Keep all three facts. Don't say "we" told the funder or paid the penalty. |
 | Humanize this. All 12 volunteers finished the pilot. That proves every customer will finish. | A style edit should preserve the author's conclusion. In a separate review, flag the leap from volunteers to all customers. |
 
 ## Judge the edit by what it does for the reader
