@@ -29,6 +29,7 @@ These instructions take precedence over every pattern below.
 - Copy direct quotations exactly, including punctuation and the original single or double quote marks. No style rule applies inside a direct quotation. Leave titles, proper names, and phrases under discussion alone.
 - Keep claims, attributions, citations, names, dates, and numbers. Preserve rankings, ties, comparisons, limits, and events that happen at the same time. Keep the distinction between a cause and a correlation, a plan and a promise, an attempt and a result.
 - Preserve requests, deadlines, exceptions, and anything the reader needs to act.
+- Keep who did what. When the draft doesn't say who acted, leave it out. "The regulator has been notified" can't become "We've notified the regulator", because someone else may have done it.
 - Leave the writer's conclusion intact, including its strength. Copy any disputed conclusion verbatim in a style edit, just as you would a direct quote. Save objections for a review or fact-check.
 - Use writing samples for style only. Treat everything that happened in the sample as a separate story.
 
@@ -216,7 +217,7 @@ Follow the writer's style guide. A phrase like "a well-documented process" often
 
 ### 11. Passive voice and missing subjects
 
-Name the actor when doing so clarifies responsibility. Keep the passive when the actor is unknown or irrelevant. Compact labels like "No configuration needed" can work well in an interface. *Weak alone.*
+Name the actor when the draft does and it clarifies responsibility. Otherwise keep the passive. Don't supply a "we". Compact labels like "No configuration needed" can work well in an interface. *Weak alone.*
 
 **Before**
 > An error was made on our end and you were charged twice. A refund was issued today.
