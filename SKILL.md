@@ -230,7 +230,7 @@ Name the actor when doing so clarifies responsibility. Keep the passive when the
 
 Look for clusters of vague judgments and formal connectors. Common examples include "additionally", "crucial", "delve", "enduring", "intricate", "landscape", "meaningful", "pivotal", "quietly", "robust", "showcase", "tapestry", "testament", and "underscore".
 
-Replace empty praise with detail. A precise technical term, a literal description, or a word the writer likes can stay. A single match proves nothing. *Weak alone.*
+Replace empty praise with detail, or cut the filler clause. Swapping flagged words for synonyms inside the same padded sentence keeps the stiff rhythm and often reads worse. A precise technical term, a literal description, or a word the writer likes can stay. A single match proves nothing. *Weak alone.*
 
 **Before**
 > Additionally, the widespread adoption of pasta is an enduring testament to Italian influence on the Somali culinary landscape.
